@@ -1,0 +1,568 @@
+{
+  "vendor": "Cisco Meraki",
+  "fetched_at": "2026-11-18T00:55:20+00:00",
+  "source_urls": [
+    "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+  ],
+  "record_count": 22,
+  "records": [
+    {
+      "id": "cisco-meraki:hardware:e3n-vmx-100",
+      "vendor": "Cisco Meraki",
+      "product_line": "vMX",
+      "type": "hardware",
+      "category": "firewall-virtual",
+      "name": "E3N-VMX 100",
+      "models": [
+        "E3N-VMX 100"
+      ],
+      "announced": "2023-12-12",
+      "end_of_sale": "2023-12-13",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2027-12-22",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: vMX",
+        "Announcement": "Dec 12, 2023",
+        "End-of-Sale Date": "Dec 13, 2023",
+        "End-of-Support Date": "Dec 22, 2027"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:eab-vmx100-3y",
+      "vendor": "Cisco Meraki",
+      "product_line": "vMX",
+      "type": "hardware",
+      "category": "firewall-virtual",
+      "name": "EAB-VMX100-3Y",
+      "models": [
+        "EAB-VMX100-3Y"
+      ],
+      "announced": "2023-12-12",
+      "end_of_sale": "2023-12-13",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2027-12-22",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: vMX",
+        "Announcement": "Dec 12, 2023",
+        "End-of-Sale Date": "Dec 13, 2023",
+        "End-of-Support Date": "Dec 22, 2027"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:eab-vmx100-5y",
+      "vendor": "Cisco Meraki",
+      "product_line": "vMX",
+      "type": "hardware",
+      "category": "firewall-virtual",
+      "name": "EAB-VMX100-5Y",
+      "models": [
+        "EAB-VMX100-5Y"
+      ],
+      "announced": "2023-12-12",
+      "end_of_sale": "2023-12-13",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2027-12-22",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: vMX",
+        "Announcement": "Dec 12, 2023",
+        "End-of-Sale Date": "Dec 13, 2023",
+        "End-of-Support Date": "Dec 22, 2027"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:mx100-hw",
+      "vendor": "Cisco Meraki",
+      "product_line": "MX",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "MX100-HW",
+      "models": [
+        "MX100-HW"
+      ],
+      "announced": "2021-08-10",
+      "end_of_sale": "2022-02-01",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2027-02-01",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: MX",
+        "Announcement": "Aug 10, 2021",
+        "End-of-Sale Date": "Feb 1, 2022",
+        "End-of-Support Date": "Feb 1, 2027"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:mx400-hw",
+      "vendor": "Cisco Meraki",
+      "product_line": "MX",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "MX400-HW",
+      "models": [
+        "MX400-HW"
+      ],
+      "announced": "2018-02-28",
+      "end_of_sale": "2018-05-20",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2025-05-20",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: MX",
+        "Announcement": "Feb 28, 2018",
+        "End-of-Sale Date": "May 20, 2018",
+        "End-of-Support Date": "May 20, 2025"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:mx50-hw",
+      "vendor": "Cisco Meraki",
+      "product_line": "MX",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "MX50-HW",
+      "models": [
+        "MX50-HW"
+      ],
+      "announced": "2011-07-15",
+      "end_of_sale": "2011-09-01",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2016-09-01",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: MX",
+        "Announcement": "Jul 15, 2011",
+        "End-of-Sale Date": "Sep 1, 2011",
+        "End-of-Support Date": "Sep 1, 2016"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:mx60-hw",
+      "vendor": "Cisco Meraki",
+      "product_line": "MX",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "MX60-HW",
+      "models": [
+        "MX60-HW"
+      ],
+      "announced": "2015-07-10",
+      "end_of_sale": "2015-10-24",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2022-10-24",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: MX",
+        "Announcement": "Jul 10, 2015",
+        "End-of-Sale Date": "Oct 24, 2015",
+        "End-of-Support Date": "Oct 24, 2022"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:mx600-hw",
+      "vendor": "Cisco Meraki",
+      "product_line": "MX",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "MX600-HW",
+      "models": [
+        "MX600-HW"
+      ],
+      "announced": "2018-02-28",
+      "end_of_sale": "2018-05-20",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2025-05-20",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: MX",
+        "Announcement": "Feb 28, 2018",
+        "End-of-Sale Date": "May 20, 2018",
+        "End-of-Support Date": "May 20, 2025"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:mx60w-hw",
+      "vendor": "Cisco Meraki",
+      "product_line": "MX",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "MX60W-HW",
+      "models": [
+        "MX60W-HW"
+      ],
+      "announced": "2015-07-10",
+      "end_of_sale": "2015-10-24",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2022-10-24",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: MX",
+        "Announcement": "Jul 10, 2015",
+        "End-of-Sale Date": "Oct 24, 2015",
+        "End-of-Support Date": "Oct 24, 2022"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:mx64-hw-mx64w-hw",
+      "vendor": "Cisco Meraki",
+      "product_line": "MX",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "MX64-HW, MX64W-HW",
+      "models": [
+        "MX64-HW",
+        "MX64W-HW"
+      ],
+      "announced": "2022-01-26",
+      "end_of_sale": "2022-07-26",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2027-07-26",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: MX",
+        "Announcement": "Jan 26, 2022",
+        "End-of-Sale Date": "July 26, 2022",
+        "End-of-Support Date": "July 26, 2027"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:mx65-hw-mx65w-hw",
+      "vendor": "Cisco Meraki",
+      "product_line": "MX",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "MX65-HW, MX65W-HW",
+      "models": [
+        "MX65-HW",
+        "MX65W-HW"
+      ],
+      "announced": "2018-11-20",
+      "end_of_sale": "2019-05-28",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2026-05-28",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: MX",
+        "Announcement": "Nov 20, 2018",
+        "End-of-Sale Date": "May 28, 2019",
+        "End-of-Support Date": "May 28, 2026"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:mx67c-hw-na-mx67c-hw-ww-mx67c-na-mx67c-ww",
+      "vendor": "Cisco Meraki",
+      "product_line": "MX",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "MX67C-HW-NA, MX67C-HW-WW, MX67C-NA, MX67C-WW",
+      "models": [
+        "MX67C-HW-NA",
+        "MX67C-HW-WW",
+        "MX67C-NA",
+        "MX67C-WW"
+      ],
+      "announced": "2026-08-27",
+      "end_of_sale": "2026-11-27",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2031-11-30",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: MX",
+        "Announcement": "Aug 27, 2026",
+        "End-of-Sale Date": "Nov 27, 2026",
+        "End-of-Support Date": "Nov 30, 2031"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:mx68cw-hw-na-mx68cw-hw-ww-mx68cw-na-mx68cw-ww",
+      "vendor": "Cisco Meraki",
+      "product_line": "MX",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "MX68CW-HW-NA, MX68CW-HW-WW, MX68CW-NA, MX68CW-WW",
+      "models": [
+        "MX68CW-HW-NA",
+        "MX68CW-HW-WW",
+        "MX68CW-NA",
+        "MX68CW-WW"
+      ],
+      "announced": "2026-08-27",
+      "end_of_sale": "2026-11-27",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2031-11-30",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: MX",
+        "Announcement": "Aug 27, 2026",
+        "End-of-Sale Date": "Nov 27, 2026",
+        "End-of-Support Date": "Nov 30, 2031"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:mx70-hw",
+      "vendor": "Cisco Meraki",
+      "product_line": "MX",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "MX70-HW",
+      "models": [
+        "MX70-HW"
+      ],
+      "announced": "2012-01-18",
+      "end_of_sale": "2012-03-31",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2017-03-31",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: MX",
+        "Announcement": "Jan 18, 2012",
+        "End-of-Sale Date": "Mar 31, 2012",
+        "End-of-Support Date": "Mar 31, 2017"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:mx80-hw",
+      "vendor": "Cisco Meraki",
+      "product_line": "MX",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "MX80-HW",
+      "models": [
+        "MX80-HW"
+      ],
+      "announced": "2016-01-26",
+      "end_of_sale": "2016-08-30",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2023-08-30",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: MX",
+        "Announcement": "Jan 26, 2016",
+        "End-of-Sale Date": "Aug 30, 2016",
+        "End-of-Support Date": "Aug 30, 2023"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:mx84-hw",
+      "vendor": "Cisco Meraki",
+      "product_line": "MX",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "MX84-HW",
+      "models": [
+        "MX84-HW"
+      ],
+      "announced": "2021-08-10",
+      "end_of_sale": "2021-10-31",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2026-10-31",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: MX",
+        "Announcement": "Aug 10, 2021",
+        "End-of-Sale Date": "Oct 31, 2021",
+        "End-of-Support Date": "Oct 31, 2026"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:mx90-hw",
+      "vendor": "Cisco Meraki",
+      "product_line": "MX",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "MX90-HW",
+      "models": [
+        "MX90-HW"
+      ],
+      "announced": "2013-11-05",
+      "end_of_sale": "2014-04-26",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2021-04-26",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: MX",
+        "Announcement": "Nov 5, 2013",
+        "End-of-Sale Date": "Apr 26, 2014",
+        "End-of-Support Date": "Apr 26, 2021"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:vmx100",
+      "vendor": "Cisco Meraki",
+      "product_line": "vMX",
+      "type": "hardware",
+      "category": "firewall-virtual",
+      "name": "vMX100",
+      "models": [
+        "vMX100"
+      ],
+      "announced": "2020-09-29",
+      "end_of_sale": "2020-12-22",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2027-12-22",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: vMX",
+        "Announcement": "Sep 29, 2020",
+        "End-of-Sale Date": "Dec 22, 2020",
+        "End-of-Support Date": "Dec 22, 2027"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:z1-hw-us-uk-eu-au",
+      "vendor": "Cisco Meraki",
+      "product_line": "Z",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "Z1-HW (US, UK, EU, AU)",
+      "models": [
+        "Z1-HW"
+      ],
+      "announced": "2018-04-27",
+      "end_of_sale": "2018-07-27",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2025-07-27",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: Teleworker Gateways (Z-Series)",
+        "Announcement": "April 27, 2018",
+        "End-of-Sale Date": "July 27, 2018",
+        "End-of-Support Date": "July 27, 2025"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:z3-hw",
+      "vendor": "Cisco Meraki",
+      "product_line": "Z",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "Z3-HW",
+      "models": [
+        "Z3-HW"
+      ],
+      "announced": "2024-03-04",
+      "end_of_sale": "2024-09-04",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2029-09-04",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: Teleworker Gateways (Z-Series)",
+        "Announcement": "Mar 4, 2024",
+        "End-of-Sale Date": "Sep 4, 2024",
+        "End-of-Support Date": "Sep 4, 2029"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:z3c-hw-na",
+      "vendor": "Cisco Meraki",
+      "product_line": "Z",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "Z3C-HW-NA",
+      "models": [
+        "Z3C-HW-NA"
+      ],
+      "announced": "2024-03-04",
+      "end_of_sale": "2024-09-04",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2029-09-04",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: Teleworker Gateways (Z-Series)",
+        "Announcement": "Mar 4, 2024",
+        "End-of-Sale Date": "Sep 4, 2024",
+        "End-of-Support Date": "Sep 4, 2029"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    },
+    {
+      "id": "cisco-meraki:hardware:z3c-hw-ww",
+      "vendor": "Cisco Meraki",
+      "product_line": "Z",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "Z3C-HW-WW",
+      "models": [
+        "Z3C-HW-WW"
+      ],
+      "announced": "2023-08-11",
+      "end_of_sale": "2024-02-11",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2029-02-11",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "section": "Routers: Teleworker Gateways (Z-Series)",
+        "Announcement": "Aug 11, 2023",
+        "End-of-Sale Date": "Feb 11, 2024",
+        "End-of-Support Date": "Feb 11, 2029"
+      },
+      "source_url": "https://documentation.meraki.com/General_Administration/Other_Topics/Meraki_End-of-Life_(EOL)_Products_and_Dates"
+    }
+  ]
+}

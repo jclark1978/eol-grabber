@@ -1,0 +1,5603 @@
+{
+  "ADM-FB8 MODULE": [
+    "fortinet:hardware:adm-fb8-module"
+  ],
+  "ADM-FB8-G": [
+    "fortinet:hardware:adm-fb8-g"
+  ],
+  "ADM-FE8 MODULE": [
+    "fortinet:hardware:adm-fe8-module"
+  ],
+  "ADM-FE8-G": [
+    "fortinet:hardware:adm-fe8-g"
+  ],
+  "ADM-XB2 MODULE": [
+    "fortinet:hardware:adm-xb2-module"
+  ],
+  "ADM-XB2-G": [
+    "fortinet:hardware:adm-xb2-g"
+  ],
+  "ADM-XD4 MODULE": [
+    "fortinet:hardware:adm-xd4-module"
+  ],
+  "ADM-XD4-G": [
+    "fortinet:hardware:adm-xd4-g"
+  ],
+  "ADM-XE2 MODULE": [
+    "fortinet:hardware:adm-xe2-module"
+  ],
+  "ASA 5505 ADAPTIVE SECURITY APPLIANCE": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA 5510 ADAPTIVE SECURITY APPLIANCE": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA 5512-X AND ASA 5515-X": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA 5520 ADAPTIVE SECURITY APPLIANCE": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA 5540 ADAPTIVE SECURITY APPLIANCES": [
+    "cisco:hardware:asa-5540-adaptive-security-appliances"
+  ],
+  "ASA 5550 ADAPTIVE SECURITY APPLIANCES": [
+    "cisco:hardware:asa-5550-adaptive-security-appliances"
+  ],
+  "ASA 5585-X ADAPTIVE SECURITY APPLIANCE": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA 9.17": [
+    "cisco:software:firepower-threat-defense-ftd-7-1-x-firepower-management-center-fmc-7-1-x-adaptive-security-appliance-asa-9-17-x-and-firepower-extensible-operating-system-fxos-2-11-x"
+  ],
+  "ASA-HD-BLANK": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-IC-6GE-CU-B": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-IC-6GE-CU-C": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-IC-6GE-SFP-B": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-IC-6GE-SFP-C": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-IC-6GECU-INC-B": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-IC-6GECU-INC-C": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-IC-A-BLANK": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-IC-B-BLANK": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-IC-C-BLANK": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-IPS-BLANK": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-PWR-AC": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-PWR-BLANK": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-PWR-DC": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-RAILS": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-SSE-AIP-65": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-10-INC": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-10-INC-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-10-INC-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-10-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-10-K8": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-10-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-20-INC": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-20-INC-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-20-INC-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-20-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-20-K8": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-20-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-40-INC": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-40-INC-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-40-INC-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-40-INC1": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-40-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-40-K8": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-40-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-60-INC": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-60-INC-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-60-INC-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-60-INC1": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-60-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-60-K8": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-SSP-60-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA-UC-100": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-UC-1000": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-UC-2000": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-UC-250": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-UC-3000": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-UC-50": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-UC-500": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-UC-750": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA-VPN-15K-BUN": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "ASA5500-ENCR-K7": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5500-ENCR-K8": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5500-ENCR-K9": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5500-SC-5": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5500-SW-CSD-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5500-SW-SVC-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5500X-SSD-120G": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5500X-SSD120INC": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5505-50-BUN-K8": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-50-BUN-K9": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-BUN-K9": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-DISTI-512": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-FIPS-KIT": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-K8": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-ME-CPW-K9": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-ME-K9": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-PWR-AC": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-RACK-MNT": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-SEC-BUN-K8": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-SEC-BUN-K9": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-SEC-NFR-K8": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-SEC-PL": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-SW-10": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-SW-10-50": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-SW-10-UL": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-SW-50": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-SW-50-UL": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-SW-UL": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-UL-BUN-K8": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5505-UL-BUN-K9": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "ASA5506": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506 SERIES SECURITY APPLIANCE WITH ASA SOFTWARE": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506-CTRL-LIC": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506-FIPS-KIT": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506-FPWR-BUN": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506-K8": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506-K9": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506-PWR-AC": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506-RACK-MNT": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506-SEC-BUN-K8": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506-SEC-BUN-K9": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506-SEC-PL": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506-SSD": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506-WALL-MNT": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506H": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506H-CTRL-LIC": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506H-DIN-MNT": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506H-FPWR-BUN": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506H-PWR-AC": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506H-RACK-MNT": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506H-SEC-PL": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506H-SP-BUN-K8": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506H-SP-BUN-K9": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506H-SSD": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506H-WALL-MNT": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506HT-BASE": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506T-BASE": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506W-CTRL-LIC": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5506WT-BASE": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "ASA5508": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5508 AND ASA5516 SERIES SECURITY APPLIANCE AND 5 YR SUBSCRIPTIONS": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5508-BRACKET": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5508-CTRL-LIC": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5508-FIPS-KIT": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5508-FPWR-BUN": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5508-FTD-BUN": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5508-FTD-HA-BUN": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5508-FTD-K9": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5508-K8": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5508-K9": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5508-SEC-PL": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5508-SSD": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5508-SSD++": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5510-AIP-NFR-K9": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-AIP10-DCK9": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-AIP10-K8": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-AIP10-K9": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-AIP10SP-K8": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-AIP10SP-K9": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-AIP20SP-K8": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-AIP20SP-K9": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-BUN-K9": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-CSC-NFR-K9": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-CSC-PRM-K9": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-CSC10-K8": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-CSC10-K9": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-CSC20-K9": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-DC-K8": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-K8": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-SEC-BUN-K9": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-SEC-NFR-K8": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-SSL100-K9": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-SSL250-K9": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5510-SSL50-K9": [
+    "cisco:hardware:asa-5510-adaptive-security-appliance"
+  ],
+  "ASA5512-DC-K8": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5512-FP-UPG": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5512-FPWR-BUN": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5512-FPWR-K9": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5512-K7": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5512-K8": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5512-K9": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5512-MB": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5512-ME-K8": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5512-ME-K9": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5515-DC-K8": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5515-FP-UPG": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5515-FPWR-K9": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5515-K7": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5515-K8": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5515-K9": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5515-MB": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5515-ME-K8": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5515-ME-K9": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "ASA5516": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5516-BRACKET": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5516-CTRL-LIC": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5516-FIPS-KIT": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5516-FPWR-BUN": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5516-FPWR-K8": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5516-FPWR-K9": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5516-FTD-BUN": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5516-FTD-HA-BUN": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5516-FTD-K9": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5516-SSD": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5516-SSD++": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5516T-BASE": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "ASA5520-AIP-NFR-K9": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-AIP10-K8": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-AIP10-K9": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-AIP20-K8": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-AIP20-K9": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-AIP40-K8": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-AIP40-K9": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-BUN-K9": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-CSC-NFR-K9": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-CSC-PRM-K9": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-CSC10-K9": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-CSC20-K8": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-CSC20-K9": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-DC-K8": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-K8": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-NFR-K8": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-SSL500-K9": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-UC-BUN-K8": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5520-UC-BUN-K9": [
+    "cisco:hardware:asa-5520-adaptive-security-appliance"
+  ],
+  "ASA5525": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525, ASA5545 & ASA5555 SERIES SECURITY APPLIANCE & 5 YR SUBSCRIPTIONS": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-CTRL-LIC": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-CU-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-DC": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-DC-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-EM750-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-FPWR-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-FPWR-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-FTD-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-K7": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-MB": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-ME-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-ME-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525-SSL250-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5525T-BASE": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5540-AIP20-K8": [
+    "cisco:hardware:asa-5540-adaptive-security-appliances"
+  ],
+  "ASA5540-AIP20-K9": [
+    "cisco:hardware:asa-5540-adaptive-security-appliances"
+  ],
+  "ASA5540-AIP40-K8": [
+    "cisco:hardware:asa-5540-adaptive-security-appliances"
+  ],
+  "ASA5540-AIP40-K9": [
+    "cisco:hardware:asa-5540-adaptive-security-appliances"
+  ],
+  "ASA5540-BUN-K9": [
+    "cisco:hardware:asa-5540-adaptive-security-appliances"
+  ],
+  "ASA5540-DC-K8": [
+    "cisco:hardware:asa-5540-adaptive-security-appliances"
+  ],
+  "ASA5540-K8": [
+    "cisco:hardware:asa-5540-adaptive-security-appliances"
+  ],
+  "ASA5540-SSL1000-K9": [
+    "cisco:hardware:asa-5540-adaptive-security-appliances"
+  ],
+  "ASA5540-SSL2500-K9": [
+    "cisco:hardware:asa-5540-adaptive-security-appliances"
+  ],
+  "ASA5545": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5545-CTRL-LIC": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5545-CU-2AC-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5545-DC-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5545-FPWR-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5545-FPWR-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5545-FTD-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5545-K7": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5545-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5545-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5545-MB": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5545-ME-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5545-ME-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5545T-BASE": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5550-BUN-K9": [
+    "cisco:hardware:asa-5550-adaptive-security-appliances"
+  ],
+  "ASA5550-DC-K8": [
+    "cisco:hardware:asa-5550-adaptive-security-appliances"
+  ],
+  "ASA5550-K8": [
+    "cisco:hardware:asa-5550-adaptive-security-appliances"
+  ],
+  "ASA5550-SSL2500-K9": [
+    "cisco:hardware:asa-5550-adaptive-security-appliances"
+  ],
+  "ASA5550-SSL5000-K9": [
+    "cisco:hardware:asa-5550-adaptive-security-appliances"
+  ],
+  "ASA5550-UC-BUN-K8": [
+    "cisco:hardware:asa-5550-adaptive-security-appliances"
+  ],
+  "ASA5550-UC-BUN-K9": [
+    "cisco:hardware:asa-5550-adaptive-security-appliances"
+  ],
+  "ASA5555": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5555-CTRL-LIC": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5555-CU-2AC-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5555-DC-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5555-FPWR-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5555-FPWR-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5555-FTD-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5555-K7": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5555-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5555-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5555-MB": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5555-ME-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5555-ME-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5555T-BASE": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "ASA5585-BLANK-F": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-BLANK-H": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-BLANK-HD": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-CHAS-AC": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-FAN": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-FIPS-KIT": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-FRONTRACK": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-HD-600GB": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-HD-600TAA": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-NETW4UP3": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-NM-20-1GE": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-NM-4-10GE": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-NM-8-10GE": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-PWR-AC": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-PWR-DC": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-RACK-KIT": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-RAILS": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-REAR-RACK": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S10-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S10-K8": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S10-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S10X-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S20-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S20-K8": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S20-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S20X-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S40-2A-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S40-2D-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S40-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S40-K8": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S40-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S60-2A-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S60-2A-K8": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S60-2A-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-S60-2D-K9": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-SEPTUM": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-SSP-10": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-SSP-10-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-SSP-20": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-SSP-20-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-SSP-40": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-SSP-40-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-SSP-60": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASA5585-SSP-60-K7": [
+    "cisco:hardware:asa-5585-x-adaptive-security-appliance"
+  ],
+  "ASM-CE4 MODULE": [
+    "fortinet:hardware:asm-ce4-module"
+  ],
+  "ASM-CX4 MODULE": [
+    "fortinet:hardware:asm-cx4-module"
+  ],
+  "ASM-CX4-G": [
+    "fortinet:hardware:asm-cx4-g"
+  ],
+  "ASM-FX2 MODULE": [
+    "fortinet:hardware:asm-fx2-module"
+  ],
+  "ASM-FX2-G": [
+    "fortinet:hardware:asm-fx2-g"
+  ],
+  "C1-1Y-FPR9K-24-TMC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "C1-1Y-FPR9K-36-TMC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "C1-1Y-FPR9K-44-TMC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "C1-3Y-FPR9K-24-TMC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "C1-3Y-FPR9K-36-TMC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "C1-3Y-FPR9K-44-TMC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "C1-FPR9K-36-TMC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "C1-FPR9K-44-TMC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "C1S1T-FP93K-SM36": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "C1S1T-FP93K-SM44": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "E3N-VMX 100": [
+    "cisco-meraki:hardware:e3n-vmx-100"
+  ],
+  "EAB-VMX100-3Y": [
+    "cisco-meraki:hardware:eab-vmx100-3y"
+  ],
+  "EAB-VMX100-5Y": [
+    "cisco-meraki:hardware:eab-vmx100-5y"
+  ],
+  "EOL_FG-VM_V-SERIES": [
+    "fortinet:hardware:eol-fg-vm-v-series"
+  ],
+  "F4110-ASA-NGFW-BUN": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "F4120-ASA-NGFW-BUN": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "F4140-ASA-NGFW-BUN": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "F4150-ASA-NGFW-BUN": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FIREPOWER 2100 SERIES SECURITY APPLIANCES & 5 YR SUBSCRIPTIONS": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FIREPOWER 4100 SERIES SECURITY APPLIANCES": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FIREPOWER 4110 SERIES SECURITY APPLIANCES & 5 YR SUBSCRIPTIONS": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FIREPOWER 4120/40/50 AND FPR 9300 SM24/36/44 SERIES SECURITY APPLIANCES/MODULES & 5 YR SUBSCRIPTIONS": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FIREPOWER 9300 SERIES SECURITY APPLIANCES": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FIREPOWER EXTENSIBLE OPERATING SYSTEM (FXOS) 2.3(X)": [
+    "cisco:software:firepower-extensible-operating-system-fxos-2-3-x"
+  ],
+  "FIREPOWER THREAT DEFENSE (FTD) 6.2.2, 6.3(X), FIREPOWER EXTENSIBLE OPERATING SYSTEM (FXOS) 2.4.1 AND FIREPOWER MANAGEMENT CENTER (FMC) 6.2.2 AND 6.3(X)": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "FIREPOWER THREAT DEFENSE (FTD) 6.2.3, FIREPOWER MANAGEMENT CENTER (FMC) 6.2.3 AND FIREPOWER EXTENSIBLE OPERATING SYSTEM (FXOS) 2.2(X)": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "FIREPOWER THREAT DEFENSE (FTD) 6.4(X), FIREPOWER MANAGEMENT CENTER (FMC) 6.4(X) AND FIREPOWER EXTENSIBLE OPERATING SYSTEM (FXOS) 2.6(X)": [
+    "cisco:software:firepower-threat-defense-ftd-6-4-x-firepower-management-center-fmc-6-4-x-and-firepower-extensible-operating-system-fxos-2-6-x"
+  ],
+  "FIREPOWER THREAT DEFENSE (FTD) 6.5(X), FIREPOWER MANAGEMENT CENTER (FMC) 6.5(X) AND FIREPOWER EXTENSIBLE OPERATING SYSTEM (FXOS) 2.7(X)": [
+    "cisco:software:firepower-threat-defense-ftd-6-5-x-firepower-management-center-fmc-6-5-x-and-firepower-extensible-operating-system-fxos-2-7-x"
+  ],
+  "FIREPOWER THREAT DEFENSE (FTD) 6.7, FIREPOWER MANAGEMENT CENTER (FMC) 6.7 AND FIREPOWER EXTENSIBLE OPERATING SYSTEM (FXOS) 2.9(X)": [
+    "cisco:software:firepower-threat-defense-ftd-6-7-firepower-management-center-fmc-6-7-and-firepower-extensible-operating-system-fxos-2-9-x"
+  ],
+  "FIREPOWER THREAT DEFENSE (FTD) 7.1.(X), FIREPOWER MANAGEMENT CENTER (FMC) 7.1.(X), ADAPTIVE SECURITY APPLIANCE(ASA) 9.17.(X) AND FIREPOWER EXTENSIBLE OPERATING SYSTEM (FXOS) 2.11.(X)": [
+    "cisco:software:firepower-threat-defense-ftd-7-1-x-firepower-management-center-fmc-7-1-x-adaptive-security-appliance-asa-9-17-x-and-firepower-extensible-operating-system-fxos-2-11-x"
+  ],
+  "FIREPOWER THREAT DEFENSE (FTD/FTDV) 6.6(X), FIREPOWER MANAGEMENT CENTER (FMC/FMCV) 6.6(X) AND FIREPOWER EXTENSIBLE OPERATING SYSTEM (FXOS) 2.8(X)": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-6-6-x-firepower-management-center-fmc-fmcv-6-6-x-and-firepower-extensible-operating-system-fxos-2-8-x"
+  ],
+  "FIREPOWER THREAT DEFENSE (FTD/FTDV) 7.0(X), FIREPOWER MANAGEMENT CENTER (FMC/FMCV) 7.0(X) AND FIREPOWER EXTENSIBLE OPERATING SYSTEM (FXOS) 2.10(X)": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "FIREPOWER THREAT DEFENSE (FTD/FTDV) 7.2(X), FIREPOWER MANAGEMENT CENTER (FMC/FMCV) 7.2(X) AND FIREPOWER EXTENSIBLE OPERATING SYSTEM (FXOS) 2.12(X)": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "FIREPOWER THREAT DEFENSE (FTD/FTDV) 7.3(X), FIREPOWER MANAGEMENT CENTER (FMC/FMCV) 7.3(X) AND FIREPOWER EXTENSIBLE OPERATING SYSTEM (FXOS) 2.13(X)": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-3-x-firepower-management-center-fmc-fmcv-7-3-x-and-firepower-extensible-operating-system-fxos-2-13-x"
+  ],
+  "FIREPOWER THREAT DEFENSE VERSIONS 6.2.0 AND 6.2.1": [
+    "cisco:software:firepower-threat-defense-versions-6-2-0-and-6-2-1"
+  ],
+  "FMC 6.2": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x",
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "FMC 6.2.2": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "FMC 6.2.3": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "FMC 6.3": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "FMC 6.4": [
+    "cisco:software:firepower-threat-defense-ftd-6-4-x-firepower-management-center-fmc-6-4-x-and-firepower-extensible-operating-system-fxos-2-6-x"
+  ],
+  "FMC 6.5": [
+    "cisco:software:firepower-threat-defense-ftd-6-5-x-firepower-management-center-fmc-6-5-x-and-firepower-extensible-operating-system-fxos-2-7-x"
+  ],
+  "FMC 6.6": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-6-6-x-firepower-management-center-fmc-fmcv-6-6-x-and-firepower-extensible-operating-system-fxos-2-8-x"
+  ],
+  "FMC 6.7": [
+    "cisco:software:firepower-threat-defense-ftd-6-7-firepower-management-center-fmc-6-7-and-firepower-extensible-operating-system-fxos-2-9-x"
+  ],
+  "FMC 7.0": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "FMC 7.1": [
+    "cisco:software:firepower-threat-defense-ftd-7-1-x-firepower-management-center-fmc-7-1-x-adaptive-security-appliance-asa-9-17-x-and-firepower-extensible-operating-system-fxos-2-11-x"
+  ],
+  "FMC 7.2": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "FMC 7.3": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-3-x-firepower-management-center-fmc-fmcv-7-3-x-and-firepower-extensible-operating-system-fxos-2-13-x"
+  ],
+  "FMC 7.7": [
+    "cisco:software:secure-firewall-threat-defense-ftd-ftdv-7-7-x-secure-firewall-management-center-fmc-fmcv-7-7-x-and-secure-firewall-extensible-operating-system-fxos-2-17-x"
+  ],
+  "FMC-C20 MODULE": [
+    "fortinet:hardware:fmc-c20-module"
+  ],
+  "FMC-C20-G": [
+    "fortinet:hardware:fmc-c20-g"
+  ],
+  "FMC-F20 MODULE": [
+    "fortinet:hardware:fmc-f20-module"
+  ],
+  "FMC-F20-G": [
+    "fortinet:hardware:fmc-f20-g"
+  ],
+  "FMC-XD2 MODULE": [
+    "fortinet:hardware:fmc-xd2-module"
+  ],
+  "FMC-XG2 MODULE": [
+    "fortinet:hardware:fmc-xg2-module"
+  ],
+  "FMC-XG2-G": [
+    "fortinet:hardware:fmc-xg2-g"
+  ],
+  "FMC-XH0 MODULE": [
+    "fortinet:hardware:fmc-xh0-module"
+  ],
+  "FORTICONTROLLER-5902D": [
+    "fortinet:hardware:forticontroller-5902d"
+  ],
+  "FORTIGATE-100": [
+    "fortinet:hardware:fortigate-100"
+  ],
+  "FORTIGATE-1000": [
+    "fortinet:hardware:fortigate-1000"
+  ],
+  "FORTIGATE-1000A": [
+    "fortinet:hardware:fortigate-1000a"
+  ],
+  "FORTIGATE-1000A-LENC": [
+    "fortinet:hardware:fortigate-1000a-lenc"
+  ],
+  "FORTIGATE-1000AFA2": [
+    "fortinet:hardware:fortigate-1000afa2"
+  ],
+  "FORTIGATE-1000C": [
+    "fortinet:hardware:fortigate-1000c"
+  ],
+  "FORTIGATE-1000C-DC": [
+    "fortinet:hardware:fortigate-1000c-dc"
+  ],
+  "FORTIGATE-1000C-LENC": [
+    "fortinet:hardware:fortigate-1000c-lenc"
+  ],
+  "FORTIGATE-1000C-USG": [
+    "fortinet:hardware:fortigate-1000c-usg"
+  ],
+  "FORTIGATE-1000D": [
+    "fortinet:hardware:fortigate-1000d"
+  ],
+  "FORTIGATE-1000D-LENC": [
+    "fortinet:hardware:fortigate-1000d-lenc"
+  ],
+  "FORTIGATE-1000D-USG": [
+    "fortinet:hardware:fortigate-1000d-usg"
+  ],
+  "FORTIGATE-1000F": [
+    "fortinet:hardware:fortigate-1000f"
+  ],
+  "FORTIGATE-1000F-LENC": [
+    "fortinet:hardware:fortigate-1000f-lenc"
+  ],
+  "FORTIGATE-1000F-TAA-FGDUS": [
+    "fortinet:hardware:fortigate-1000f-taa-fgdus"
+  ],
+  "FORTIGATE-1000F-USGF": [
+    "fortinet:hardware:fortigate-1000f-usgf"
+  ],
+  "FORTIGATE-1001F": [
+    "fortinet:hardware:fortigate-1001f"
+  ],
+  "FORTIGATE-1001F-TAA-FGDUS": [
+    "fortinet:hardware:fortigate-1001f-taa-fgdus"
+  ],
+  "FORTIGATE-100A": [
+    "fortinet:hardware:fortigate-100a"
+  ],
+  "FORTIGATE-100D": [
+    "fortinet:hardware:fortigate-100d"
+  ],
+  "FORTIGATE-100D-G": [
+    "fortinet:hardware:fortigate-100d-g"
+  ],
+  "FORTIGATE-100D-LENC": [
+    "fortinet:hardware:fortigate-100d-lenc"
+  ],
+  "FORTIGATE-100E": [
+    "fortinet:hardware:fortigate-100e"
+  ],
+  "FORTIGATE-100E-LENC": [
+    "fortinet:hardware:fortigate-100e-lenc"
+  ],
+  "FORTIGATE-100E-USG": [
+    "fortinet:hardware:fortigate-100e-usg"
+  ],
+  "FORTIGATE-100EF": [
+    "fortinet:hardware:fortigate-100ef"
+  ],
+  "FORTIGATE-100EF-USG": [
+    "fortinet:hardware:fortigate-100ef-usg"
+  ],
+  "FORTIGATE-100F": [
+    "fortinet:hardware:fortigate-100f"
+  ],
+  "FORTIGATE-100F-LENC": [
+    "fortinet:hardware:fortigate-100f-lenc"
+  ],
+  "FORTIGATE-100F-USG": [
+    "fortinet:hardware:fortigate-100f-usg"
+  ],
+  "FORTIGATE-101E": [
+    "fortinet:hardware:fortigate-101e"
+  ],
+  "FORTIGATE-101E-LENC": [
+    "fortinet:hardware:fortigate-101e-lenc"
+  ],
+  "FORTIGATE-101E-USG": [
+    "fortinet:hardware:fortigate-101e-usg"
+  ],
+  "FORTIGATE-101F": [
+    "fortinet:hardware:fortigate-101f"
+  ],
+  "FORTIGATE-101F-LENC": [
+    "fortinet:hardware:fortigate-101f-lenc"
+  ],
+  "FORTIGATE-101F-USG": [
+    "fortinet:hardware:fortigate-101f-usg"
+  ],
+  "FORTIGATE-1100E": [
+    "fortinet:hardware:fortigate-1100e"
+  ],
+  "FORTIGATE-1100E-DC": [
+    "fortinet:hardware:fortigate-1100e-dc"
+  ],
+  "FORTIGATE-1100E-DC-USG": [
+    "fortinet:hardware:fortigate-1100e-dc-usg"
+  ],
+  "FORTIGATE-1100E-LENC": [
+    "fortinet:hardware:fortigate-1100e-lenc"
+  ],
+  "FORTIGATE-1101E": [
+    "fortinet:hardware:fortigate-1101e"
+  ],
+  "FORTIGATE-1101E-LENC": [
+    "fortinet:hardware:fortigate-1101e-lenc"
+  ],
+  "FORTIGATE-1101E-USG": [
+    "fortinet:hardware:fortigate-1101e-usg"
+  ],
+  "FORTIGATE-110C": [
+    "fortinet:hardware:fortigate-110c"
+  ],
+  "FORTIGATE-110C-G": [
+    "fortinet:hardware:fortigate-110c-g"
+  ],
+  "FORTIGATE-111C": [
+    "fortinet:hardware:fortigate-111c"
+  ],
+  "FORTIGATE-111C-G": [
+    "fortinet:hardware:fortigate-111c-g"
+  ],
+  "FORTIGATE-1200D": [
+    "fortinet:hardware:fortigate-1200d"
+  ],
+  "FORTIGATE-1200D-LENC": [
+    "fortinet:hardware:fortigate-1200d-lenc"
+  ],
+  "FORTIGATE-1200D-USG": [
+    "fortinet:hardware:fortigate-1200d-usg"
+  ],
+  "FORTIGATE-1240B": [
+    "fortinet:hardware:fortigate-1240b"
+  ],
+  "FORTIGATE-1240B-DC": [
+    "fortinet:hardware:fortigate-1240b-dc"
+  ],
+  "FORTIGATE-1240B-G": [
+    "fortinet:hardware:fortigate-1240b-g"
+  ],
+  "FORTIGATE-1240B-LENC-G": [
+    "fortinet:hardware:fortigate-1240b-lenc-g"
+  ],
+  "FORTIGATE-140D": [
+    "fortinet:hardware:fortigate-140d"
+  ],
+  "FORTIGATE-140D-POE": [
+    "fortinet:hardware:fortigate-140d-poe"
+  ],
+  "FORTIGATE-140D-POE-T1": [
+    "fortinet:hardware:fortigate-140d-poe-t1"
+  ],
+  "FORTIGATE-140E": [
+    "fortinet:hardware:fortigate-140e"
+  ],
+  "FORTIGATE-140E-POE": [
+    "fortinet:hardware:fortigate-140e-poe"
+  ],
+  "FORTIGATE-1500D": [
+    "fortinet:hardware:fortigate-1500d"
+  ],
+  "FORTIGATE-1500D-DC": [
+    "fortinet:hardware:fortigate-1500d-dc"
+  ],
+  "FORTIGATE-1500D-DC-USG": [
+    "fortinet:hardware:fortigate-1500d-dc-usg"
+  ],
+  "FORTIGATE-1500D-LENC": [
+    "fortinet:hardware:fortigate-1500d-lenc"
+  ],
+  "FORTIGATE-1500D-USG": [
+    "fortinet:hardware:fortigate-1500d-usg"
+  ],
+  "FORTIGATE-1500DT": [
+    "fortinet:hardware:fortigate-1500dt"
+  ],
+  "FORTIGATE-1500DT-USG": [
+    "fortinet:hardware:fortigate-1500dt-usg"
+  ],
+  "FORTIGATE-200": [
+    "fortinet:hardware:fortigate-200"
+  ],
+  "FORTIGATE-200-HD": [
+    "fortinet:hardware:fortigate-200-hd"
+  ],
+  "FORTIGATE-2000E": [
+    "fortinet:hardware:fortigate-2000e"
+  ],
+  "FORTIGATE-2000E-LENC": [
+    "fortinet:hardware:fortigate-2000e-lenc"
+  ],
+  "FORTIGATE-2000E-USG": [
+    "fortinet:hardware:fortigate-2000e-usg"
+  ],
+  "FORTIGATE-200A": [
+    "fortinet:hardware:fortigate-200a"
+  ],
+  "FORTIGATE-200A-HD": [
+    "fortinet:hardware:fortigate-200a-hd"
+  ],
+  "FORTIGATE-200B": [
+    "fortinet:hardware:fortigate-200b"
+  ],
+  "FORTIGATE-200B-G": [
+    "fortinet:hardware:fortigate-200b-g"
+  ],
+  "FORTIGATE-200B-LENC": [
+    "fortinet:hardware:fortigate-200b-lenc"
+  ],
+  "FORTIGATE-200B-LENC-G": [
+    "fortinet:hardware:fortigate-200b-lenc-g"
+  ],
+  "FORTIGATE-200B-POE": [
+    "fortinet:hardware:fortigate-200b-poe"
+  ],
+  "FORTIGATE-200B-POE-G": [
+    "fortinet:hardware:fortigate-200b-poe-g"
+  ],
+  "FORTIGATE-200D": [
+    "fortinet:hardware:fortigate-200d"
+  ],
+  "FORTIGATE-200D-LENC": [
+    "fortinet:hardware:fortigate-200d-lenc"
+  ],
+  "FORTIGATE-200D-POE": [
+    "fortinet:hardware:fortigate-200d-poe"
+  ],
+  "FORTIGATE-200D-POE-USG": [
+    "fortinet:hardware:fortigate-200d-poe-usg"
+  ],
+  "FORTIGATE-200E": [
+    "fortinet:hardware:fortigate-200e"
+  ],
+  "FORTIGATE-200E-LENC": [
+    "fortinet:hardware:fortigate-200e-lenc"
+  ],
+  "FORTIGATE-200E-USG": [
+    "fortinet:hardware:fortigate-200e-usg"
+  ],
+  "FORTIGATE-200F": [
+    "fortinet:hardware:fortigate-200f"
+  ],
+  "FORTIGATE-200F-USG": [
+    "fortinet:hardware:fortigate-200f-usg"
+  ],
+  "FORTIGATE-201E": [
+    "fortinet:hardware:fortigate-201e"
+  ],
+  "FORTIGATE-201E-LENC": [
+    "fortinet:hardware:fortigate-201e-lenc"
+  ],
+  "FORTIGATE-201E-USG": [
+    "fortinet:hardware:fortigate-201e-usg"
+  ],
+  "FORTIGATE-201F": [
+    "fortinet:hardware:fortigate-201f"
+  ],
+  "FORTIGATE-201F-LENC": [
+    "fortinet:hardware:fortigate-201f-lenc"
+  ],
+  "FORTIGATE-201F-USG": [
+    "fortinet:hardware:fortigate-201f-usg"
+  ],
+  "FORTIGATE-20C": [
+    "fortinet:hardware:fortigate-20c"
+  ],
+  "FORTIGATE-20C-ADSL-A": [
+    "fortinet:hardware:fortigate-20c-adsl-a"
+  ],
+  "FORTIGATE-20C-LENC": [
+    "fortinet:hardware:fortigate-20c-lenc"
+  ],
+  "FORTIGATE-2200E": [
+    "fortinet:hardware:fortigate-2200e"
+  ],
+  "FORTIGATE-2201E": [
+    "fortinet:hardware:fortigate-2201e"
+  ],
+  "FORTIGATE-2201E-ACDC": [
+    "fortinet:hardware:fortigate-2201e-acdc"
+  ],
+  "FORTIGATE-224B": [
+    "fortinet:hardware:fortigate-224b"
+  ],
+  "FORTIGATE-240D": [
+    "fortinet:hardware:fortigate-240d"
+  ],
+  "FORTIGATE-240D-LENC": [
+    "fortinet:hardware:fortigate-240d-lenc"
+  ],
+  "FORTIGATE-240D-POE": [
+    "fortinet:hardware:fortigate-240d-poe"
+  ],
+  "FORTIGATE-240D-POE-USG": [
+    "fortinet:hardware:fortigate-240d-poe-usg"
+  ],
+  "FORTIGATE-2500E": [
+    "fortinet:hardware:fortigate-2500e"
+  ],
+  "FORTIGATE-2500E-LENC": [
+    "fortinet:hardware:fortigate-2500e-lenc"
+  ],
+  "FORTIGATE-2500E-USG": [
+    "fortinet:hardware:fortigate-2500e-usg"
+  ],
+  "FORTIGATE-280D-POE": [
+    "fortinet:hardware:fortigate-280d-poe"
+  ],
+  "FORTIGATE-280D-POE-USG": [
+    "fortinet:hardware:fortigate-280d-poe-usg"
+  ],
+  "FORTIGATE-300": [
+    "fortinet:hardware:fortigate-300"
+  ],
+  "FORTIGATE-3000": [
+    "fortinet:hardware:fortigate-3000"
+  ],
+  "FORTIGATE-3000D": [
+    "fortinet:hardware:fortigate-3000d"
+  ],
+  "FORTIGATE-3000D-DC": [
+    "fortinet:hardware:fortigate-3000d-dc"
+  ],
+  "FORTIGATE-3000D-DC-USG": [
+    "fortinet:hardware:fortigate-3000d-dc-usg"
+  ],
+  "FORTIGATE-3000D-USG": [
+    "fortinet:hardware:fortigate-3000d-usg"
+  ],
+  "FORTIGATE-300A": [
+    "fortinet:hardware:fortigate-300a"
+  ],
+  "FORTIGATE-300A-HD": [
+    "fortinet:hardware:fortigate-300a-hd"
+  ],
+  "FORTIGATE-300C": [
+    "fortinet:hardware:fortigate-300c"
+  ],
+  "FORTIGATE-300C-G": [
+    "fortinet:hardware:fortigate-300c-g"
+  ],
+  "FORTIGATE-300C-G-LENC": [
+    "fortinet:hardware:fortigate-300c-g-lenc"
+  ],
+  "FORTIGATE-300C-LENC": [
+    "fortinet:hardware:fortigate-300c-lenc"
+  ],
+  "FORTIGATE-300D": [
+    "fortinet:hardware:fortigate-300d"
+  ],
+  "FORTIGATE-300D-LENC": [
+    "fortinet:hardware:fortigate-300d-lenc"
+  ],
+  "FORTIGATE-300D-USG": [
+    "fortinet:hardware:fortigate-300d-usg"
+  ],
+  "FORTIGATE-300E": [
+    "fortinet:hardware:fortigate-300e"
+  ],
+  "FORTIGATE-300E-LENC": [
+    "fortinet:hardware:fortigate-300e-lenc"
+  ],
+  "FORTIGATE-300E-USG": [
+    "fortinet:hardware:fortigate-300e-usg"
+  ],
+  "FORTIGATE-3016B": [
+    "fortinet:hardware:fortigate-3016b"
+  ],
+  "FORTIGATE-3016B-G": [
+    "fortinet:hardware:fortigate-3016b-g"
+  ],
+  "FORTIGATE-301E": [
+    "fortinet:hardware:fortigate-301e"
+  ],
+  "FORTIGATE-301E-LENC": [
+    "fortinet:hardware:fortigate-301e-lenc"
+  ],
+  "FORTIGATE-301E-USG": [
+    "fortinet:hardware:fortigate-301e-usg"
+  ],
+  "FORTIGATE-3040B": [
+    "fortinet:hardware:fortigate-3040b"
+  ],
+  "FORTIGATE-3040B-DC": [
+    "fortinet:hardware:fortigate-3040b-dc"
+  ],
+  "FORTIGATE-3040B-LENC": [
+    "fortinet:hardware:fortigate-3040b-lenc"
+  ],
+  "FORTIGATE-3040B-USG": [
+    "fortinet:hardware:fortigate-3040b-usg"
+  ],
+  "FORTIGATE-30B": [
+    "fortinet:hardware:fortigate-30b"
+  ],
+  "FORTIGATE-30D": [
+    "fortinet:hardware:fortigate-30d"
+  ],
+  "FORTIGATE-30D-POE": [
+    "fortinet:hardware:fortigate-30d-poe"
+  ],
+  "FORTIGATE-30E": [
+    "fortinet:hardware:fortigate-30e"
+  ],
+  "FORTIGATE-30E-3G4G-GBL": [
+    "fortinet:hardware:fortigate-30e-3g4g-gbl"
+  ],
+  "FORTIGATE-30E-3G4G-INTL": [
+    "fortinet:hardware:fortigate-30e-3g4g-intl"
+  ],
+  "FORTIGATE-30E-3G4G-NAM": [
+    "fortinet:hardware:fortigate-30e-3g4g-nam"
+  ],
+  "FORTIGATE-30E-LENC": [
+    "fortinet:hardware:fortigate-30e-lenc"
+  ],
+  "FORTIGATE-30E-USG": [
+    "fortinet:hardware:fortigate-30e-usg"
+  ],
+  "FORTIGATE-3100D": [
+    "fortinet:hardware:fortigate-3100d"
+  ],
+  "FORTIGATE-3100D-DC": [
+    "fortinet:hardware:fortigate-3100d-dc"
+  ],
+  "FORTIGATE-3100D-USG": [
+    "fortinet:hardware:fortigate-3100d-usg"
+  ],
+  "FORTIGATE-310B": [
+    "fortinet:hardware:fortigate-310b"
+  ],
+  "FORTIGATE-310B-DC": [
+    "fortinet:hardware:fortigate-310b-dc"
+  ],
+  "FORTIGATE-310B-DC-G": [
+    "fortinet:hardware:fortigate-310b-dc-g"
+  ],
+  "FORTIGATE-310B-G": [
+    "fortinet:hardware:fortigate-310b-g"
+  ],
+  "FORTIGATE-310B-LENC": [
+    "fortinet:hardware:fortigate-310b-lenc"
+  ],
+  "FORTIGATE-310B-LENC-G": [
+    "fortinet:hardware:fortigate-310b-lenc-g"
+  ],
+  "FORTIGATE-311B": [
+    "fortinet:hardware:fortigate-311b"
+  ],
+  "FORTIGATE-311B-G": [
+    "fortinet:hardware:fortigate-311b-g"
+  ],
+  "FORTIGATE-3140B": [
+    "fortinet:hardware:fortigate-3140b"
+  ],
+  "FORTIGATE-3140B-DC": [
+    "fortinet:hardware:fortigate-3140b-dc"
+  ],
+  "FORTIGATE-3140B-G": [
+    "fortinet:hardware:fortigate-3140b-g"
+  ],
+  "FORTIGATE-3140B-LENC": [
+    "fortinet:hardware:fortigate-3140b-lenc"
+  ],
+  "FORTIGATE-3200D": [
+    "fortinet:hardware:fortigate-3200d"
+  ],
+  "FORTIGATE-3200D-DC": [
+    "fortinet:hardware:fortigate-3200d-dc"
+  ],
+  "FORTIGATE-3200D-USG": [
+    "fortinet:hardware:fortigate-3200d-usg"
+  ],
+  "FORTIGATE-3240C": [
+    "fortinet:hardware:fortigate-3240c"
+  ],
+  "FORTIGATE-3240C-DC": [
+    "fortinet:hardware:fortigate-3240c-dc"
+  ],
+  "FORTIGATE-3300E": [
+    "fortinet:hardware:fortigate-3300e"
+  ],
+  "FORTIGATE-3300E-USG": [
+    "fortinet:hardware:fortigate-3300e-usg"
+  ],
+  "FORTIGATE-3301E": [
+    "fortinet:hardware:fortigate-3301e"
+  ],
+  "FORTIGATE-3301E-LENC": [
+    "fortinet:hardware:fortigate-3301e-lenc"
+  ],
+  "FORTIGATE-3301E-USG": [
+    "fortinet:hardware:fortigate-3301e-usg"
+  ],
+  "FORTIGATE-3400E": [
+    "fortinet:hardware:fortigate-3400e"
+  ],
+  "FORTIGATE-3400E-DC": [
+    "fortinet:hardware:fortigate-3400e-dc"
+  ],
+  "FORTIGATE-3400E-LENC": [
+    "fortinet:hardware:fortigate-3400e-lenc"
+  ],
+  "FORTIGATE-3400E-USG": [
+    "fortinet:hardware:fortigate-3400e-usg"
+  ],
+  "FORTIGATE-3401E": [
+    "fortinet:hardware:fortigate-3401e"
+  ],
+  "FORTIGATE-3401E-DC": [
+    "fortinet:hardware:fortigate-3401e-dc"
+  ],
+  "FORTIGATE-3401E-LENC": [
+    "fortinet:hardware:fortigate-3401e-lenc"
+  ],
+  "FORTIGATE-3401E-USG": [
+    "fortinet:hardware:fortigate-3401e-usg"
+  ],
+  "FORTIGATE-3600": [
+    "fortinet:hardware:fortigate-3600"
+  ],
+  "FORTIGATE-3600A": [
+    "fortinet:hardware:fortigate-3600a"
+  ],
+  "FORTIGATE-3600C": [
+    "fortinet:hardware:fortigate-3600c"
+  ],
+  "FORTIGATE-3600C-DC": [
+    "fortinet:hardware:fortigate-3600c-dc"
+  ],
+  "FORTIGATE-3600C-LENC": [
+    "fortinet:hardware:fortigate-3600c-lenc"
+  ],
+  "FORTIGATE-3600E": [
+    "fortinet:hardware:fortigate-3600e"
+  ],
+  "FORTIGATE-3600E-DC": [
+    "fortinet:hardware:fortigate-3600e-dc"
+  ],
+  "FORTIGATE-3600E-USG": [
+    "fortinet:hardware:fortigate-3600e-usg"
+  ],
+  "FORTIGATE-3600LX2": [
+    "fortinet:hardware:fortigate-3600lx2"
+  ],
+  "FORTIGATE-3600LX4": [
+    "fortinet:hardware:fortigate-3600lx4"
+  ],
+  "FORTIGATE-3601E": [
+    "fortinet:hardware:fortigate-3601e"
+  ],
+  "FORTIGATE-3601E-LENC": [
+    "fortinet:hardware:fortigate-3601e-lenc"
+  ],
+  "FORTIGATE-3601E-USG": [
+    "fortinet:hardware:fortigate-3601e-usg"
+  ],
+  "FORTIGATE-3700D": [
+    "fortinet:hardware:fortigate-3700d"
+  ],
+  "FORTIGATE-3700D-DC": [
+    "fortinet:hardware:fortigate-3700d-dc"
+  ],
+  "FORTIGATE-3700D-DC-NEBS": [
+    "fortinet:hardware:fortigate-3700d-dc-nebs"
+  ],
+  "FORTIGATE-3700D-DC-NEBS-USG": [
+    "fortinet:hardware:fortigate-3700d-dc-nebs-usg"
+  ],
+  "FORTIGATE-3700D-LENC": [
+    "fortinet:hardware:fortigate-3700d-lenc"
+  ],
+  "FORTIGATE-3700D-NEBS": [
+    "fortinet:hardware:fortigate-3700d-nebs"
+  ],
+  "FORTIGATE-3700D-USG": [
+    "fortinet:hardware:fortigate-3700d-usg"
+  ],
+  "FORTIGATE-3700DX": [
+    "fortinet:hardware:fortigate-3700dx"
+  ],
+  "FORTIGATE-3800D": [
+    "fortinet:hardware:fortigate-3800d"
+  ],
+  "FORTIGATE-3800D-DC": [
+    "fortinet:hardware:fortigate-3800d-dc"
+  ],
+  "FORTIGATE-3810A-DC": [
+    "fortinet:hardware:fortigate-3810a-dc"
+  ],
+  "FORTIGATE-3810A-DC-G": [
+    "fortinet:hardware:fortigate-3810a-dc-g"
+  ],
+  "FORTIGATE-3810A-E4": [
+    "fortinet:hardware:fortigate-3810a-e4"
+  ],
+  "FORTIGATE-3810A-E4-G": [
+    "fortinet:hardware:fortigate-3810a-e4-g"
+  ],
+  "FORTIGATE-3810A-LENC": [
+    "fortinet:hardware:fortigate-3810a-lenc"
+  ],
+  "FORTIGATE-3810D": [
+    "fortinet:hardware:fortigate-3810d"
+  ],
+  "FORTIGATE-3810D-DC": [
+    "fortinet:hardware:fortigate-3810d-dc"
+  ],
+  "FORTIGATE-3810D-DC-NEBS": [
+    "fortinet:hardware:fortigate-3810d-dc-nebs"
+  ],
+  "FORTIGATE-3810D-NEBS": [
+    "fortinet:hardware:fortigate-3810d-nebs"
+  ],
+  "FORTIGATE-3810D-USG": [
+    "fortinet:hardware:fortigate-3810d-usg"
+  ],
+  "FORTIGATE-3815D": [
+    "fortinet:hardware:fortigate-3815d"
+  ],
+  "FORTIGATE-3815D-DC": [
+    "fortinet:hardware:fortigate-3815d-dc"
+  ],
+  "FORTIGATE-3815D-DC-NEBS": [
+    "fortinet:hardware:fortigate-3815d-dc-nebs"
+  ],
+  "FORTIGATE-3815D-NEBS": [
+    "fortinet:hardware:fortigate-3815d-nebs"
+  ],
+  "FORTIGATE-3815D-USG": [
+    "fortinet:hardware:fortigate-3815d-usg"
+  ],
+  "FORTIGATE-3950B": [
+    "fortinet:hardware:fortigate-3950b"
+  ],
+  "FORTIGATE-3950B-DC": [
+    "fortinet:hardware:fortigate-3950b-dc"
+  ],
+  "FORTIGATE-3950B-DC-R": [
+    "fortinet:hardware:fortigate-3950b-dc-r"
+  ],
+  "FORTIGATE-3950B-G": [
+    "fortinet:hardware:fortigate-3950b-g"
+  ],
+  "FORTIGATE-3950B-LENC": [
+    "fortinet:hardware:fortigate-3950b-lenc"
+  ],
+  "FORTIGATE-3950B-R": [
+    "fortinet:hardware:fortigate-3950b-r"
+  ],
+  "FORTIGATE-3950B-USG": [
+    "fortinet:hardware:fortigate-3950b-usg"
+  ],
+  "FORTIGATE-3951B": [
+    "fortinet:hardware:fortigate-3951b"
+  ],
+  "FORTIGATE-3951B-DC": [
+    "fortinet:hardware:fortigate-3951b-dc"
+  ],
+  "FORTIGATE-3960E": [
+    "fortinet:hardware:fortigate-3960e"
+  ],
+  "FORTIGATE-3960E-ACDC": [
+    "fortinet:hardware:fortigate-3960e-acdc"
+  ],
+  "FORTIGATE-3960E-DC": [
+    "fortinet:hardware:fortigate-3960e-dc"
+  ],
+  "FORTIGATE-3960E-LENC": [
+    "fortinet:hardware:fortigate-3960e-lenc"
+  ],
+  "FORTIGATE-3960E-USG": [
+    "fortinet:hardware:fortigate-3960e-usg"
+  ],
+  "FORTIGATE-3980E": [
+    "fortinet:hardware:fortigate-3980e"
+  ],
+  "FORTIGATE-3980E-DC": [
+    "fortinet:hardware:fortigate-3980e-dc"
+  ],
+  "FORTIGATE-3980E-LENC": [
+    "fortinet:hardware:fortigate-3980e-lenc"
+  ],
+  "FORTIGATE-3980E-USG": [
+    "fortinet:hardware:fortigate-3980e-usg"
+  ],
+  "FORTIGATE-400": [
+    "fortinet:hardware:fortigate-400"
+  ],
+  "FORTIGATE-4000P": [
+    "fortinet:hardware:fortigate-4000p"
+  ],
+  "FORTIGATE-4000S": [
+    "fortinet:hardware:fortigate-4000s"
+  ],
+  "FORTIGATE-400A": [
+    "fortinet:hardware:fortigate-400a"
+  ],
+  "FORTIGATE-400A-HD": [
+    "fortinet:hardware:fortigate-400a-hd"
+  ],
+  "FORTIGATE-400D": [
+    "fortinet:hardware:fortigate-400d"
+  ],
+  "FORTIGATE-400D-LENC": [
+    "fortinet:hardware:fortigate-400d-lenc"
+  ],
+  "FORTIGATE-400D-USG": [
+    "fortinet:hardware:fortigate-400d-usg"
+  ],
+  "FORTIGATE-400E": [
+    "fortinet:hardware:fortigate-400e"
+  ],
+  "FORTIGATE-400E-BYPASS": [
+    "fortinet:hardware:fortigate-400e-bypass"
+  ],
+  "FORTIGATE-400E-BYPASS-LENC": [
+    "fortinet:hardware:fortigate-400e-bypass-lenc"
+  ],
+  "FORTIGATE-4010B": [
+    "fortinet:hardware:fortigate-4010b"
+  ],
+  "FORTIGATE-401E": [
+    "fortinet:hardware:fortigate-401e"
+  ],
+  "FORTIGATE-401E-DC": [
+    "fortinet:hardware:fortigate-401e-dc"
+  ],
+  "FORTIGATE-401E-LENC": [
+    "fortinet:hardware:fortigate-401e-lenc"
+  ],
+  "FORTIGATE-401E-USG": [
+    "fortinet:hardware:fortigate-401e-usg"
+  ],
+  "FORTIGATE-40C": [
+    "fortinet:hardware:fortigate-40c"
+  ],
+  "FORTIGATE-40C-LENC": [
+    "fortinet:hardware:fortigate-40c-lenc"
+  ],
+  "FORTIGATE-50": [
+    "fortinet:hardware:fortigate-50"
+  ],
+  "FORTIGATE-500": [
+    "fortinet:hardware:fortigate-500"
+  ],
+  "FORTIGATE-5001 SX": [
+    "fortinet:hardware:fortigate-5001-sx"
+  ],
+  "FORTIGATE-5001-FA2": [
+    "fortinet:hardware:fortigate-5001-fa2"
+  ],
+  "FORTIGATE-5001-SX-G": [
+    "fortinet:hardware:fortigate-5001-sx-g"
+  ],
+  "FORTIGATE-5001A-DW": [
+    "fortinet:hardware:fortigate-5001a-dw"
+  ],
+  "FORTIGATE-5001A-DW-G": [
+    "fortinet:hardware:fortigate-5001a-dw-g"
+  ],
+  "FORTIGATE-5001A-DW-LENC": [
+    "fortinet:hardware:fortigate-5001a-dw-lenc"
+  ],
+  "FORTIGATE-5001A-SW": [
+    "fortinet:hardware:fortigate-5001a-sw"
+  ],
+  "FORTIGATE-5001A-SW-G": [
+    "fortinet:hardware:fortigate-5001a-sw-g"
+  ],
+  "FORTIGATE-5001B": [
+    "fortinet:hardware:fortigate-5001b"
+  ],
+  "FORTIGATE-5001B-USG": [
+    "fortinet:hardware:fortigate-5001b-usg"
+  ],
+  "FORTIGATE-5001C": [
+    "fortinet:hardware:fortigate-5001c"
+  ],
+  "FORTIGATE-5001C-USG": [
+    "fortinet:hardware:fortigate-5001c-usg"
+  ],
+  "FORTIGATE-5001D": [
+    "fortinet:hardware:fortigate-5001d"
+  ],
+  "FORTIGATE-5001D-LENC": [
+    "fortinet:hardware:fortigate-5001d-lenc"
+  ],
+  "FORTIGATE-5001D-USG": [
+    "fortinet:hardware:fortigate-5001d-usg"
+  ],
+  "FORTIGATE-5001E": [
+    "fortinet:hardware:fortigate-5001e"
+  ],
+  "FORTIGATE-5001E1": [
+    "fortinet:hardware:fortigate-5001e1"
+  ],
+  "FORTIGATE-5001E1-USG": [
+    "fortinet:hardware:fortigate-5001e1-usg"
+  ],
+  "FORTIGATE-5001FA2-LENC": [
+    "fortinet:hardware:fortigate-5001fa2-lenc"
+  ],
+  "FORTIGATE-5002FB2": [
+    "fortinet:hardware:fortigate-5002fb2"
+  ],
+  "FORTIGATE-5005FA2": [
+    "fortinet:hardware:fortigate-5005fa2"
+  ],
+  "FORTIGATE-500A": [
+    "fortinet:hardware:fortigate-500a"
+  ],
+  "FORTIGATE-500A-HD": [
+    "fortinet:hardware:fortigate-500a-hd"
+  ],
+  "FORTIGATE-500D": [
+    "fortinet:hardware:fortigate-500d"
+  ],
+  "FORTIGATE-500D-LENC": [
+    "fortinet:hardware:fortigate-500d-lenc"
+  ],
+  "FORTIGATE-500D-USG": [
+    "fortinet:hardware:fortigate-500d-usg"
+  ],
+  "FORTIGATE-500E": [
+    "fortinet:hardware:fortigate-500e"
+  ],
+  "FORTIGATE-500E-LENC": [
+    "fortinet:hardware:fortigate-500e-lenc"
+  ],
+  "FORTIGATE-500E-USG": [
+    "fortinet:hardware:fortigate-500e-usg"
+  ],
+  "FORTIGATE-501E": [
+    "fortinet:hardware:fortigate-501e"
+  ],
+  "FORTIGATE-501E-LENC": [
+    "fortinet:hardware:fortigate-501e-lenc"
+  ],
+  "FORTIGATE-501E-USG": [
+    "fortinet:hardware:fortigate-501e-usg"
+  ],
+  "FORTIGATE-5050-DC": [
+    "fortinet:hardware:fortigate-5050-dc"
+  ],
+  "FORTIGATE-5050-DC-G": [
+    "fortinet:hardware:fortigate-5050-dc-g"
+  ],
+  "FORTIGATE-5050FA": [
+    "fortinet:hardware:fortigate-5050fa"
+  ],
+  "FORTIGATE-5050SAP": [
+    "fortinet:hardware:fortigate-5050sap"
+  ],
+  "FORTIGATE-5050SM": [
+    "fortinet:hardware:fortigate-5050sm"
+  ],
+  "FORTIGATE-50A": [
+    "fortinet:hardware:fortigate-50a"
+  ],
+  "FORTIGATE-50B": [
+    "fortinet:hardware:fortigate-50b"
+  ],
+  "FORTIGATE-50B-G": [
+    "fortinet:hardware:fortigate-50b-g"
+  ],
+  "FORTIGATE-50B-LENC": [
+    "fortinet:hardware:fortigate-50b-lenc"
+  ],
+  "FORTIGATE-50E": [
+    "fortinet:hardware:fortigate-50e"
+  ],
+  "FORTIGATE-50E-USG": [
+    "fortinet:hardware:fortigate-50e-usg"
+  ],
+  "FORTIGATE-5101C": [
+    "fortinet:hardware:fortigate-5101c"
+  ],
+  "FORTIGATE-5101C-G": [
+    "fortinet:hardware:fortigate-5101c-g"
+  ],
+  "FORTIGATE-5101C-LENC": [
+    "fortinet:hardware:fortigate-5101c-lenc"
+  ],
+  "FORTIGATE-5140-DC": [
+    "fortinet:hardware:fortigate-5140-dc"
+  ],
+  "FORTIGATE-51B": [
+    "fortinet:hardware:fortigate-51b"
+  ],
+  "FORTIGATE-51B-LENC": [
+    "fortinet:hardware:fortigate-51b-lenc"
+  ],
+  "FORTIGATE-51E": [
+    "fortinet:hardware:fortigate-51e"
+  ],
+  "FORTIGATE-52E": [
+    "fortinet:hardware:fortigate-52e"
+  ],
+  "FORTIGATE-52E-USG": [
+    "fortinet:hardware:fortigate-52e-usg"
+  ],
+  "FORTIGATE-60": [
+    "fortinet:hardware:fortigate-60"
+  ],
+  "FORTIGATE-6001F": [
+    "fortinet:hardware:fortigate-6001f"
+  ],
+  "FORTIGATE-600C": [
+    "fortinet:hardware:fortigate-600c"
+  ],
+  "FORTIGATE-600C-DC": [
+    "fortinet:hardware:fortigate-600c-dc"
+  ],
+  "FORTIGATE-600C-DC-G": [
+    "fortinet:hardware:fortigate-600c-dc-g"
+  ],
+  "FORTIGATE-600C-LENC": [
+    "fortinet:hardware:fortigate-600c-lenc"
+  ],
+  "FORTIGATE-600C-USG": [
+    "fortinet:hardware:fortigate-600c-usg"
+  ],
+  "FORTIGATE-600D": [
+    "fortinet:hardware:fortigate-600d"
+  ],
+  "FORTIGATE-600E": [
+    "fortinet:hardware:fortigate-600e"
+  ],
+  "FORTIGATE-600F": [
+    "fortinet:hardware:fortigate-600f"
+  ],
+  "FORTIGATE-600F-LENC": [
+    "fortinet:hardware:fortigate-600f-lenc"
+  ],
+  "FORTIGATE-600F-TAA-FGDUS": [
+    "fortinet:hardware:fortigate-600f-taa-fgdus"
+  ],
+  "FORTIGATE-601E": [
+    "fortinet:hardware:fortigate-601e"
+  ],
+  "FORTIGATE-601F": [
+    "fortinet:hardware:fortigate-601f"
+  ],
+  "FORTIGATE-601F-TAA-FGDUS": [
+    "fortinet:hardware:fortigate-601f-taa-fgdus"
+  ],
+  "FORTIGATE-60ADSL": [
+    "fortinet:hardware:fortigate-60adsl"
+  ],
+  "FORTIGATE-60B": [
+    "fortinet:hardware:fortigate-60b"
+  ],
+  "FORTIGATE-60C": [
+    "fortinet:hardware:fortigate-60c"
+  ],
+  "FORTIGATE-60C-G": [
+    "fortinet:hardware:fortigate-60c-g"
+  ],
+  "FORTIGATE-60C-POE": [
+    "fortinet:hardware:fortigate-60c-poe"
+  ],
+  "FORTIGATE-60C-SFP": [
+    "fortinet:hardware:fortigate-60c-sfp"
+  ],
+  "FORTIGATE-60D": [
+    "fortinet:hardware:fortigate-60d"
+  ],
+  "FORTIGATE-60D-3G4G-VZW": [
+    "fortinet:hardware:fortigate-60d-3g4g-vzw"
+  ],
+  "FORTIGATE-60D-LENC": [
+    "fortinet:hardware:fortigate-60d-lenc"
+  ],
+  "FORTIGATE-60D-POE": [
+    "fortinet:hardware:fortigate-60d-poe"
+  ],
+  "FORTIGATE-60D-POE-USG": [
+    "fortinet:hardware:fortigate-60d-poe-usg"
+  ],
+  "FORTIGATE-60D-USG": [
+    "fortinet:hardware:fortigate-60d-usg"
+  ],
+  "FORTIGATE-60E": [
+    "fortinet:hardware:fortigate-60e"
+  ],
+  "FORTIGATE-60E-DSL": [
+    "fortinet:hardware:fortigate-60e-dsl"
+  ],
+  "FORTIGATE-60E-DSLJ": [
+    "fortinet:hardware:fortigate-60e-dslj"
+  ],
+  "FORTIGATE-60E-LENC": [
+    "fortinet:hardware:fortigate-60e-lenc"
+  ],
+  "FORTIGATE-60E-POE": [
+    "fortinet:hardware:fortigate-60e-poe"
+  ],
+  "FORTIGATE-60E-POE-USG": [
+    "fortinet:hardware:fortigate-60e-poe-usg"
+  ],
+  "FORTIGATE-60E-USG": [
+    "fortinet:hardware:fortigate-60e-usg"
+  ],
+  "FORTIGATE-60F": [
+    "fortinet:hardware:fortigate-60f"
+  ],
+  "FORTIGATE-60F-LENC": [
+    "fortinet:hardware:fortigate-60f-lenc"
+  ],
+  "FORTIGATE-60F-USG": [
+    "fortinet:hardware:fortigate-60f-usg"
+  ],
+  "FORTIGATE-60M": [
+    "fortinet:hardware:fortigate-60m"
+  ],
+  "FORTIGATE-61E": [
+    "fortinet:hardware:fortigate-61e"
+  ],
+  "FORTIGATE-61E-USG": [
+    "fortinet:hardware:fortigate-61e-usg"
+  ],
+  "FORTIGATE-61F": [
+    "fortinet:hardware:fortigate-61f"
+  ],
+  "FORTIGATE-61F-LENC": [
+    "fortinet:hardware:fortigate-61f-lenc"
+  ],
+  "FORTIGATE-61F-USG": [
+    "fortinet:hardware:fortigate-61f-usg"
+  ],
+  "FORTIGATE-620B": [
+    "fortinet:hardware:fortigate-620b"
+  ],
+  "FORTIGATE-620B-DC": [
+    "fortinet:hardware:fortigate-620b-dc"
+  ],
+  "FORTIGATE-620B-DC-G": [
+    "fortinet:hardware:fortigate-620b-dc-g"
+  ],
+  "FORTIGATE-620B-G": [
+    "fortinet:hardware:fortigate-620b-g"
+  ],
+  "FORTIGATE-620B-LENC": [
+    "fortinet:hardware:fortigate-620b-lenc"
+  ],
+  "FORTIGATE-621B": [
+    "fortinet:hardware:fortigate-621b"
+  ],
+  "FORTIGATE-621B-G": [
+    "fortinet:hardware:fortigate-621b-g"
+  ],
+  "FORTIGATE-6300F": [
+    "fortinet:hardware:fortigate-6300f"
+  ],
+  "FORTIGATE-6300F-DC": [
+    "fortinet:hardware:fortigate-6300f-dc"
+  ],
+  "FORTIGATE-6300F-USG": [
+    "fortinet:hardware:fortigate-6300f-usg"
+  ],
+  "FORTIGATE-6301F": [
+    "fortinet:hardware:fortigate-6301f"
+  ],
+  "FORTIGATE-6301F-DC": [
+    "fortinet:hardware:fortigate-6301f-dc"
+  ],
+  "FORTIGATE-6301F-LENC": [
+    "fortinet:hardware:fortigate-6301f-lenc"
+  ],
+  "FORTIGATE-6301F-USG": [
+    "fortinet:hardware:fortigate-6301f-usg"
+  ],
+  "FORTIGATE-6500F": [
+    "fortinet:hardware:fortigate-6500f"
+  ],
+  "FORTIGATE-6500F-DC": [
+    "fortinet:hardware:fortigate-6500f-dc"
+  ],
+  "FORTIGATE-6500F-DC-TAA-FGDUS": [
+    "fortinet:hardware:fortigate-6500f-dc-taa-fgdus"
+  ],
+  "FORTIGATE-6500F-USG": [
+    "fortinet:hardware:fortigate-6500f-usg"
+  ],
+  "FORTIGATE-6501F": [
+    "fortinet:hardware:fortigate-6501f"
+  ],
+  "FORTIGATE-6501F-DC": [
+    "fortinet:hardware:fortigate-6501f-dc"
+  ],
+  "FORTIGATE-6501F-DC-TAA-FGDUS": [
+    "fortinet:hardware:fortigate-6501f-dc-taa-fgdus"
+  ],
+  "FORTIGATE-6501F-LENC": [
+    "fortinet:hardware:fortigate-6501f-lenc"
+  ],
+  "FORTIGATE-6501F-USG": [
+    "fortinet:hardware:fortigate-6501f-usg"
+  ],
+  "FORTIGATE-7040E-1": [
+    "fortinet:hardware:fortigate-7040e-1"
+  ],
+  "FORTIGATE-7040E-1/2/3/4/5/6-USG": [
+    "fortinet:hardware:fortigate-7040e-1-2-3-4-5-6-usg"
+  ],
+  "FORTIGATE-7040E-2": [
+    "fortinet:hardware:fortigate-7040e-2"
+  ],
+  "FORTIGATE-7040E-3": [
+    "fortinet:hardware:fortigate-7040e-3"
+  ],
+  "FORTIGATE-7040E-4": [
+    "fortinet:hardware:fortigate-7040e-4"
+  ],
+  "FORTIGATE-7040E-5": [
+    "fortinet:hardware:fortigate-7040e-5"
+  ],
+  "FORTIGATE-7040E-6": [
+    "fortinet:hardware:fortigate-7040e-6"
+  ],
+  "FORTIGATE-7060E-1": [
+    "fortinet:hardware:fortigate-7060e-1"
+  ],
+  "FORTIGATE-7060E-3": [
+    "fortinet:hardware:fortigate-7060e-3"
+  ],
+  "FORTIGATE-70D": [
+    "fortinet:hardware:fortigate-70d"
+  ],
+  "FORTIGATE-70D-LENC": [
+    "fortinet:hardware:fortigate-70d-lenc"
+  ],
+  "FORTIGATE-70D-POE": [
+    "fortinet:hardware:fortigate-70d-poe"
+  ],
+  "FORTIGATE-70F": [
+    "fortinet:hardware:fortigate-70f"
+  ],
+  "FORTIGATE-70F-TAA-FGDUS": [
+    "fortinet:hardware:fortigate-70f-taa-fgdus"
+  ],
+  "FORTIGATE-800": [
+    "fortinet:hardware:fortigate-800"
+  ],
+  "FORTIGATE-800-G": [
+    "fortinet:hardware:fortigate-800-g"
+  ],
+  "FORTIGATE-800C": [
+    "fortinet:hardware:fortigate-800c"
+  ],
+  "FORTIGATE-800C-DC": [
+    "fortinet:hardware:fortigate-800c-dc"
+  ],
+  "FORTIGATE-800C-LENC": [
+    "fortinet:hardware:fortigate-800c-lenc"
+  ],
+  "FORTIGATE-800C-USG": [
+    "fortinet:hardware:fortigate-800c-usg"
+  ],
+  "FORTIGATE-800D": [
+    "fortinet:hardware:fortigate-800d"
+  ],
+  "FORTIGATE-800D-LENC": [
+    "fortinet:hardware:fortigate-800d-lenc"
+  ],
+  "FORTIGATE-800D-USG": [
+    "fortinet:hardware:fortigate-800d-usg"
+  ],
+  "FORTIGATE-800F": [
+    "fortinet:hardware:fortigate-800f"
+  ],
+  "FORTIGATE-80C": [
+    "fortinet:hardware:fortigate-80c"
+  ],
+  "FORTIGATE-80C-G": [
+    "fortinet:hardware:fortigate-80c-g"
+  ],
+  "FORTIGATE-80C-LENC": [
+    "fortinet:hardware:fortigate-80c-lenc"
+  ],
+  "FORTIGATE-80CM": [
+    "fortinet:hardware:fortigate-80cm"
+  ],
+  "FORTIGATE-80CM-G": [
+    "fortinet:hardware:fortigate-80cm-g"
+  ],
+  "FORTIGATE-80D": [
+    "fortinet:hardware:fortigate-80d"
+  ],
+  "FORTIGATE-80E": [
+    "fortinet:hardware:fortigate-80e"
+  ],
+  "FORTIGATE-80E-POE": [
+    "fortinet:hardware:fortigate-80e-poe"
+  ],
+  "FORTIGATE-80E-POE-USG": [
+    "fortinet:hardware:fortigate-80e-poe-usg"
+  ],
+  "FORTIGATE-80E-USG": [
+    "fortinet:hardware:fortigate-80e-usg"
+  ],
+  "FORTIGATE-80F-BYPASS-GEN2": [
+    "fortinet:hardware:fortigate-80f-bypass-gen2"
+  ],
+  "FORTIGATE-81E": [
+    "fortinet:hardware:fortigate-81e"
+  ],
+  "FORTIGATE-81E-POE": [
+    "fortinet:hardware:fortigate-81e-poe"
+  ],
+  "FORTIGATE-81E-POE-USG": [
+    "fortinet:hardware:fortigate-81e-poe-usg"
+  ],
+  "FORTIGATE-81E-USG": [
+    "fortinet:hardware:fortigate-81e-usg"
+  ],
+  "FORTIGATE-82C": [
+    "fortinet:hardware:fortigate-82c"
+  ],
+  "FORTIGATE-900D": [
+    "fortinet:hardware:fortigate-900d"
+  ],
+  "FORTIGATE-900D-LENC": [
+    "fortinet:hardware:fortigate-900d-lenc"
+  ],
+  "FORTIGATE-900D-USG": [
+    "fortinet:hardware:fortigate-900d-usg"
+  ],
+  "FORTIGATE-90D": [
+    "fortinet:hardware:fortigate-90d"
+  ],
+  "FORTIGATE-90D-LENC": [
+    "fortinet:hardware:fortigate-90d-lenc"
+  ],
+  "FORTIGATE-90D-POE": [
+    "fortinet:hardware:fortigate-90d-poe"
+  ],
+  "FORTIGATE-90D-USG": [
+    "fortinet:hardware:fortigate-90d-usg"
+  ],
+  "FORTIGATE-90E": [
+    "fortinet:hardware:fortigate-90e"
+  ],
+  "FORTIGATE-91E": [
+    "fortinet:hardware:fortigate-91e"
+  ],
+  "FORTIGATE-91E-USG": [
+    "fortinet:hardware:fortigate-91e-usg"
+  ],
+  "FORTIGATE-92D": [
+    "fortinet:hardware:fortigate-92d"
+  ],
+  "FORTIGATE-94D-POE": [
+    "fortinet:hardware:fortigate-94d-poe"
+  ],
+  "FORTIGATE-98D-POE": [
+    "fortinet:hardware:fortigate-98d-poe"
+  ],
+  "FORTIGATE-RUGGED-30D": [
+    "fortinet:hardware:fortigate-rugged-30d"
+  ],
+  "FORTIGATE-RUGGED-35D": [
+    "fortinet:hardware:fortigate-rugged-35d"
+  ],
+  "FORTIGATE-RUGGED-60D": [
+    "fortinet:hardware:fortigate-rugged-60d"
+  ],
+  "FORTIGATE-RUGGED-60D-LENC": [
+    "fortinet:hardware:fortigate-rugged-60d-lenc"
+  ],
+  "FORTIGATE-RUGGED-60D-USG": [
+    "fortinet:hardware:fortigate-rugged-60d-usg"
+  ],
+  "FORTIGATE-VM": [
+    "fortinet:hardware:fortigate-vm"
+  ],
+  "FORTIGATE-VM (HYPERVISOR-SPECIFIC SKUS)": [
+    "fortinet:hardware:fortigate-vm-hypervisor-specific-skus"
+  ],
+  "FORTIGATE-VM USG (HYPERVISOR-SPECIFIC SKUS)": [
+    "fortinet:hardware:fortigate-vm-usg-hypervisor-specific-skus"
+  ],
+  "FORTIGATE-VM00": [
+    "fortinet:hardware:fortigate-vm00"
+  ],
+  "FORTIGATE-VMX": [
+    "fortinet:hardware:fortigate-vmx"
+  ],
+  "FORTIGATE-VMX V2 FOR NSX": [
+    "fortinet:hardware:fortigate-vmx-v2-for-nsx"
+  ],
+  "FORTIGATE-VMX-USG": [
+    "fortinet:hardware:fortigate-vmx-usg"
+  ],
+  "FORTIGATE-VM_MSSP_BANDWIDTH": [
+    "fortinet:hardware:fortigate-vm-mssp-bandwidth"
+  ],
+  "FORTIGATERUGGED 90D": [
+    "fortinet:hardware:fortigaterugged-90d"
+  ],
+  "FORTIGATERUGGED 90D-LENC": [
+    "fortinet:hardware:fortigaterugged-90d-lenc"
+  ],
+  "FORTIGATERUGGED-100C": [
+    "fortinet:hardware:fortigaterugged-100c"
+  ],
+  "FORTIGATERUGGED-60F": [
+    "fortinet:hardware:fortigaterugged-60f"
+  ],
+  "FORTIGATERUGGED-60F-LENC": [
+    "fortinet:hardware:fortigaterugged-60f-lenc"
+  ],
+  "FORTIGATERUGGED-60F-USG": [
+    "fortinet:hardware:fortigaterugged-60f-usg"
+  ],
+  "FORTIGATEVOICE-40D2": [
+    "fortinet:hardware:fortigatevoice-40d2"
+  ],
+  "FORTIGATEVOICE-70D4": [
+    "fortinet:hardware:fortigatevoice-70d4"
+  ],
+  "FORTIGATEVOICE-80C": [
+    "fortinet:hardware:fortigatevoice-80c"
+  ],
+  "FORTIOS 3.3": [
+    "fortinet:software:fortios-3-3"
+  ],
+  "FORTIOS 3.4": [
+    "fortinet:software:fortios-3-4"
+  ],
+  "FORTIOS 3.5": [
+    "fortinet:software:fortios-3-5"
+  ],
+  "FORTIOS 3.6": [
+    "fortinet:software:fortios-3-6"
+  ],
+  "FORTIOS 3.7": [
+    "fortinet:software:fortios-3-7"
+  ],
+  "FORTIOS 4.0": [
+    "fortinet:software:fortios-4-0"
+  ],
+  "FORTIOS 4.1": [
+    "fortinet:software:fortios-4-1"
+  ],
+  "FORTIOS 4.2": [
+    "fortinet:software:fortios-4-2"
+  ],
+  "FORTIOS 4.3": [
+    "fortinet:software:fortios-4-3"
+  ],
+  "FORTIOS 5.0": [
+    "fortinet:software:fortios-5-0"
+  ],
+  "FORTIOS 5.2": [
+    "fortinet:software:fortios-5-2"
+  ],
+  "FORTIOS 5.4": [
+    "fortinet:software:fortios-5-4"
+  ],
+  "FORTIOS 5.6": [
+    "fortinet:software:fortios-5-6"
+  ],
+  "FORTIOS 6.0": [
+    "fortinet:software:fortios-6-0"
+  ],
+  "FORTIOS 6.2": [
+    "fortinet:software:fortios-6-2"
+  ],
+  "FORTIOS 6.4": [
+    "fortinet:software:fortios-6-4"
+  ],
+  "FORTIOS 7.0": [
+    "fortinet:software:fortios-7-0"
+  ],
+  "FORTIOS 7.2": [
+    "fortinet:software:fortios-7-2"
+  ],
+  "FORTIOS 7.4": [
+    "fortinet:software:fortios-7-4"
+  ],
+  "FORTIOS 7.6": [
+    "fortinet:software:fortios-7-6"
+  ],
+  "FORTIOS 8.0": [
+    "fortinet:software:fortios-8-0"
+  ],
+  "FORTIOS-VM": [
+    "fortinet:hardware:fortios-vm"
+  ],
+  "FORTISWITCH-5203B": [
+    "fortinet:hardware:fortiswitch-5203b"
+  ],
+  "FORTIWIFI-20C": [
+    "fortinet:hardware:fortiwifi-20c"
+  ],
+  "FORTIWIFI-20C-ADSL-A": [
+    "fortinet:hardware:fortiwifi-20c-adsl-a"
+  ],
+  "FORTIWIFI-30B": [
+    "fortinet:hardware:fortiwifi-30b"
+  ],
+  "FORTIWIFI-30D": [
+    "fortinet:hardware:fortiwifi-30d"
+  ],
+  "FORTIWIFI-30D-POE": [
+    "fortinet:hardware:fortiwifi-30d-poe"
+  ],
+  "FORTIWIFI-30E": [
+    "fortinet:hardware:fortiwifi-30e"
+  ],
+  "FORTIWIFI-30E-3G4G-INTL": [
+    "fortinet:hardware:fortiwifi-30e-3g4g-intl"
+  ],
+  "FORTIWIFI-30E-3G4G-NAM": [
+    "fortinet:hardware:fortiwifi-30e-3g4g-nam"
+  ],
+  "FORTIWIFI-40C": [
+    "fortinet:hardware:fortiwifi-40c"
+  ],
+  "FORTIWIFI-40F": [
+    "fortinet:hardware:fortiwifi-40f"
+  ],
+  "FORTIWIFI-40F-3G4G": [
+    "fortinet:hardware:fortiwifi-40f-3g4g"
+  ],
+  "FORTIWIFI-40F-3G4G-TAA-FGDUS": [
+    "fortinet:hardware:fortiwifi-40f-3g4g-taa-fgdus"
+  ],
+  "FORTIWIFI-50B": [
+    "fortinet:hardware:fortiwifi-50b"
+  ],
+  "FORTIWIFI-50B-G": [
+    "fortinet:hardware:fortiwifi-50b-g"
+  ],
+  "FORTIWIFI-50E": [
+    "fortinet:hardware:fortiwifi-50e"
+  ],
+  "FORTIWIFI-50E-2R": [
+    "fortinet:hardware:fortiwifi-50e-2r"
+  ],
+  "FORTIWIFI-50E-USG": [
+    "fortinet:hardware:fortiwifi-50e-usg"
+  ],
+  "FORTIWIFI-51E": [
+    "fortinet:hardware:fortiwifi-51e"
+  ],
+  "FORTIWIFI-51E-LENC": [
+    "fortinet:hardware:fortiwifi-51e-lenc"
+  ],
+  "FORTIWIFI-60": [
+    "fortinet:hardware:fortiwifi-60"
+  ],
+  "FORTIWIFI-60A": [
+    "fortinet:hardware:fortiwifi-60a"
+  ],
+  "FORTIWIFI-60AM": [
+    "fortinet:hardware:fortiwifi-60am"
+  ],
+  "FORTIWIFI-60B": [
+    "fortinet:hardware:fortiwifi-60b"
+  ],
+  "FORTIWIFI-60C": [
+    "fortinet:hardware:fortiwifi-60c"
+  ],
+  "FORTIWIFI-60C-G": [
+    "fortinet:hardware:fortiwifi-60c-g"
+  ],
+  "FORTIWIFI-60CM": [
+    "fortinet:hardware:fortiwifi-60cm"
+  ],
+  "FORTIWIFI-60CM-3G4G-B": [
+    "fortinet:hardware:fortiwifi-60cm-3g4g-b"
+  ],
+  "FORTIWIFI-60CM-G": [
+    "fortinet:hardware:fortiwifi-60cm-g"
+  ],
+  "FORTIWIFI-60CX-ADSL-A": [
+    "fortinet:hardware:fortiwifi-60cx-adsl-a"
+  ],
+  "FORTIWIFI-60CX-ADSL-A-G": [
+    "fortinet:hardware:fortiwifi-60cx-adsl-a-g"
+  ],
+  "FORTIWIFI-60D": [
+    "fortinet:hardware:fortiwifi-60d"
+  ],
+  "FORTIWIFI-60D-3G4G-VZW": [
+    "fortinet:hardware:fortiwifi-60d-3g4g-vzw"
+  ],
+  "FORTIWIFI-60D-3G4G-VZW-USG": [
+    "fortinet:hardware:fortiwifi-60d-3g4g-vzw-usg"
+  ],
+  "FORTIWIFI-60D-USG": [
+    "fortinet:hardware:fortiwifi-60d-usg"
+  ],
+  "FORTIWIFI-60E": [
+    "fortinet:hardware:fortiwifi-60e"
+  ],
+  "FORTIWIFI-60E-DSL": [
+    "fortinet:hardware:fortiwifi-60e-dsl"
+  ],
+  "FORTIWIFI-60E-DSLJ": [
+    "fortinet:hardware:fortiwifi-60e-dslj"
+  ],
+  "FORTIWIFI-60E-USG": [
+    "fortinet:hardware:fortiwifi-60e-usg"
+  ],
+  "FORTIWIFI-60F": [
+    "fortinet:hardware:fortiwifi-60f"
+  ],
+  "FORTIWIFI-61E": [
+    "fortinet:hardware:fortiwifi-61e"
+  ],
+  "FORTIWIFI-61E-USG": [
+    "fortinet:hardware:fortiwifi-61e-usg"
+  ],
+  "FORTIWIFI-61F": [
+    "fortinet:hardware:fortiwifi-61f"
+  ],
+  "FORTIWIFI-61F-USG": [
+    "fortinet:hardware:fortiwifi-61f-usg"
+  ],
+  "FORTIWIFI-80CM": [
+    "fortinet:hardware:fortiwifi-80cm"
+  ],
+  "FORTIWIFI-80CM-G": [
+    "fortinet:hardware:fortiwifi-80cm-g"
+  ],
+  "FORTIWIFI-81CM": [
+    "fortinet:hardware:fortiwifi-81cm"
+  ],
+  "FORTIWIFI-81F-2R": [
+    "fortinet:hardware:fortiwifi-81f-2r"
+  ],
+  "FORTIWIFI-81F-2R-3G4G-DSL": [
+    "fortinet:hardware:fortiwifi-81f-2r-3g4g-dsl"
+  ],
+  "FORTIWIFI-81F-2R-3G4G-POE": [
+    "fortinet:hardware:fortiwifi-81f-2r-3g4g-poe"
+  ],
+  "FORTIWIFI-81F-2R-3G4G-POE-TAA-FGDUS": [
+    "fortinet:hardware:fortiwifi-81f-2r-3g4g-poe-taa-fgdus"
+  ],
+  "FORTIWIFI-81F-2R-POE": [
+    "fortinet:hardware:fortiwifi-81f-2r-poe"
+  ],
+  "FORTIWIFI-81F-2R-TAA-FGDUS": [
+    "fortinet:hardware:fortiwifi-81f-2r-taa-fgdus"
+  ],
+  "FORTIWIFI-90D": [
+    "fortinet:hardware:fortiwifi-90d"
+  ],
+  "FORTIWIFI-90D-I": [
+    "fortinet:hardware:fortiwifi-90d-i"
+  ],
+  "FORTIWIFI-90D-J": [
+    "fortinet:hardware:fortiwifi-90d-j"
+  ],
+  "FORTIWIFI-90D-K": [
+    "fortinet:hardware:fortiwifi-90d-k"
+  ],
+  "FORTIWIFI-90D-POE": [
+    "fortinet:hardware:fortiwifi-90d-poe"
+  ],
+  "FORTIWIFI-90D-USG": [
+    "fortinet:hardware:fortiwifi-90d-usg"
+  ],
+  "FORTIWIFI-92D": [
+    "fortinet:hardware:fortiwifi-92d"
+  ],
+  "FORTIWIFIVOICE-80CS": [
+    "fortinet:hardware:fortiwifivoice-80cs"
+  ],
+  "FORTIWIFIVOICE-80CS-G": [
+    "fortinet:hardware:fortiwifivoice-80cs-g"
+  ],
+  "FP-8000-BEZEL": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FP-NMSB-10G": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FP-NMSB-10G-": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FP-NMSB-1U-10G": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FP-NMSB-1U-10G-": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FP-NMSB-40G": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FP-NMSB-40G-": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FP-PWR-AC-1000W": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FP8000-RAILS": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FP8000-RND-ADPT": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FP8000-SRLKIT": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FP8140-STACK": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FP8300-STACK": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FP9K-OPT-OUT": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-2100-FIPS-KIT": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR-2110": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR-2110-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR-2120": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR-2120-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR-2130": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR-2130-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR-2140": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR-2140-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR-4100-FIPS-KIT": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR-4110-K9": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR-4112-CHAS-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR-4112-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR-4115-CHAS-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR-4115-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR-4120-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR-4125-CHAS-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR-4125-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR-4140-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR-4145-CHAS-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR-4145-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR-4150-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR-9300-E-K9": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-9300-N-K9": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-9300-X-K9": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-C9300": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-C9300-AC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-C9300-DC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-C9300-FIPS-KIT": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-C9300-FIPSKIT": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-C9300-HVDC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-C9300-X-AC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-CH-9300-AC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-CH-9300-DC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-CH-9300-HVDC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-CH-9300-X-AC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-DNM-2X100G": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-MSP-SSD": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR-NM-2X100G": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-NM-2X40G-F": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-NM-4X100G": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-NM-4X40G": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-NM-4X40G-F": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-NM-6X10LR-F": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-NM-6X10SR-F": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-NM-6X1SX-F": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-NM-8X10G": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-NM-8X1G": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR-NM-8X1G-F": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-NM-BLANK": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR-SM-SD-32G": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR2100-ASA": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2100-FMC-BUN-PR": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2110-ASA-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2110-ASA-K9-CAP": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2110-BUN": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2110-FTD-HA-BUN": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2110-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2110-NGFW-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2110-NGIPS-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2110-P": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2110T-T": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2110T-TC": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2110T-TM": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2110T-TMC": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2120-ASA-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2120-BUN": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2120-FTD-HA-BUN": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2120-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2120-NGFW-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2120-NGIPS-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2120-P": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2120T-T": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2120T-TC": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2120T-TM": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2120T-TMC": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2130-ASA-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2130-ASA-K9-CAP": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2130-BUN": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2130-FTD-HA-BUN": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2130-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2130-NGFW-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2130-NGIPS-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2130-P": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2130T-T": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2130T-TC": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2130T-TM": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2130T-TMC": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2140-ASA-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2140-BUN": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2140-FTD-HA-BUN": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2140-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2140-NGFW-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2140-NGIPS-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2140-P": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2140T-T": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2140T-TC": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2140T-TM": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2140T-TMC": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-ACK": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-ASASC-10": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-ASASC-5": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-BBLKD": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-CBL-MGMT": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-ENC-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-EXCLUDE-SUBS": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-FAN": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-MEM-C1X16": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-MEM-C2X16": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-MEM-C2X32": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-MEM-N1X8": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-MEM-N2X8": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-NM-6X10LR-F": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-NM-6X10SR-F": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-NM-6X1SX-F": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-NM-8X10G": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-NM-8X1G": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-NM-8X1G-F": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-NM-BLANK": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-PSU-BLANK": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-PWR-AC-400": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-PWR-DC-350": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-RAIL-BRKT": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-RM-BRKT": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-RMK": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-RMK-FIPS": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-RSLIDE": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-SLIDE-FIPS": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-SLIDE-RAILS": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-SSD-BBLKD": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-SSD100": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-SSD200": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR2K-TD-ENC-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR4100-ASA": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4110-AMP-K9": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR4110-ASA-K9": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR4110-BUN": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR4110-BUN-PR": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4110-FTD-HA-BUN": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR4110-NGFW-K9": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR4110-NGIPS-K9": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR4110ASA-BUN-PR": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4110IPS-BUN-PR": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "FPR4110NGFW-BUN-PR": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4110T-BASE": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4112-ASA-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4112-BUN": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4112-FTD-HA-BUN": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4112-NGFW-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4112-NGIPS-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4112-P": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4112T-T": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4112T-TC": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4112T-TM": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4112T-TMC": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4115-ASA-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4115-BUN": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4115-FTD-HA-BUN": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4115-NGFW-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4115-NGIPS-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4115-P": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4115T-T": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4115T-TC": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4115T-TM": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4115T-TMC": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4120-AMP-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4120-ASA-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4120-BUN": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4120-FTD-HA-BUN": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4120-NGFW-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4120-NGIPS-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4120T-BASE": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4120T-T": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4120T-TC": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4120T-TM": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4120T-TMC": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4125-ASA-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4125-BUN": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4125-FTD-HA-BUN": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4125-NGFW-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4125-NGIPS-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4125-P": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4125T-T": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4125T-TC": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4125T-TM": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4125T-TMC": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4140-AMP-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4140-ASA-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4140-BUN": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4140-FTD-HA-BUN": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4140-NGFW-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4140-NGIPS-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4140T-BASE": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4140T-T": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4140T-TC": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4140T-TM": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4140T-TMC": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4145-ASA-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4145-BUN": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4145-FTD-HA-BUN": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4145-NGFW-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4145-NGIPS-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4145-P": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4145T-T": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4145T-TC": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4145T-TM": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4145T-TMC": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4150-AMP-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4150-ASA-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4150-BUN": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4150-FTD-HA-BUN": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4150-NGFW-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4150-NGIPS-K9": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4150T-BASE": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4150T-T": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4150T-TC": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4150T-TM": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4150T-TMC": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR4K-ACC-KIT": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-ACC-KIT2": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-ASA-CAR": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-ASA-NGFW-BUN": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-ASA-PU-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-ASA-VPN-BUN": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-ASASC-10": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-CBL-MGMT": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-ENC-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-FAN": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-FTD-CAR": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-FTD-CAR-5Y": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-MI-LIC": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-NM-2X100G": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-NM-2X40G-F": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-NM-4X40G": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-NM-4X40G-F": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-NM-6X10LR-F": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-NM-6X10SR-F": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-NM-6X1SX-F": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-NM-8X10G": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-NM-8X1G-F": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-NM-BLANK": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-PSU-BLANK": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-PWR-AC-1100": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-PWR-DC-950": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-RACK-MNT": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-S-FAN": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-S-FAN-": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-SSD-BBLKD": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-SSD200": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-SSD400": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-SSD400-": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-SSD800": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-SSD800-": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR4K-TD-ENC-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "FPR9K-ACK": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-ASA-CAR": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-DNM-2X100G": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-FAN": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-FTD-BUN": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-FTD-CAR": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-FTD-X-BUN": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-MI-LIC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-NM-2X100G": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-NM-2X40G-F": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-NM-4X100G": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-NM-4X40G": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-NM-4X40G-F": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-NM-6X10LR-F": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-NM-6X10SR-F": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-NM-6X1SX-F": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-NM-8X10G": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-NM-8X1G-F": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-NM-BLANK": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-NM-DIV": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-PS-AC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-PS-DC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-PS-HVDC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-PS-X-AC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-PSU-BLANK": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-RMK": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM-24": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR9K-SM-36": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR9K-SM-40": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM-44": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR9K-SM-48": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM-56": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM-BBLKD": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM-BLANK": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM-ENT": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM-NEB": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM-S800GS1": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM-SECGW": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM-SSD1.6TB": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM-SSD1.6TB-": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM-XTM": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM24-FTD-BUN": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR9K-SM36-FTD-BUN": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR9K-SM40-FTD-BUN": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM44-FTD-BUN": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPR9K-SM48-FTD-BUN": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SM56-FTD-BUN": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SUP": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-SUP-BLANK": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-TD-BASE": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-TD-ENC-K9": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9K-X32G2RW": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9KDNM2X100G-F": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9KT-HA-BUN": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9KT-HA-X-BUN": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FPR9KT-SM36-HA-BUN": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "FPRDNM2X100G-F": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "FSM-064 MODULE": [
+    "fortinet:hardware:fsm-064-module"
+  ],
+  "FTD 6.2": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x",
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x",
+    "cisco:software:firepower-threat-defense-versions-6-2-0-and-6-2-1"
+  ],
+  "FTD 6.2.0": [
+    "cisco:software:firepower-threat-defense-versions-6-2-0-and-6-2-1"
+  ],
+  "FTD 6.2.1": [
+    "cisco:software:firepower-threat-defense-versions-6-2-0-and-6-2-1"
+  ],
+  "FTD 6.2.2": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "FTD 6.2.3": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "FTD 6.3": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "FTD 6.4": [
+    "cisco:software:firepower-threat-defense-ftd-6-4-x-firepower-management-center-fmc-6-4-x-and-firepower-extensible-operating-system-fxos-2-6-x"
+  ],
+  "FTD 6.5": [
+    "cisco:software:firepower-threat-defense-ftd-6-5-x-firepower-management-center-fmc-6-5-x-and-firepower-extensible-operating-system-fxos-2-7-x"
+  ],
+  "FTD 6.6": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-6-6-x-firepower-management-center-fmc-fmcv-6-6-x-and-firepower-extensible-operating-system-fxos-2-8-x"
+  ],
+  "FTD 6.7": [
+    "cisco:software:firepower-threat-defense-ftd-6-7-firepower-management-center-fmc-6-7-and-firepower-extensible-operating-system-fxos-2-9-x"
+  ],
+  "FTD 7.0": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "FTD 7.1": [
+    "cisco:software:firepower-threat-defense-ftd-7-1-x-firepower-management-center-fmc-7-1-x-adaptive-security-appliance-asa-9-17-x-and-firepower-extensible-operating-system-fxos-2-11-x"
+  ],
+  "FTD 7.2": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "FTD 7.3": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-3-x-firepower-management-center-fmc-fmcv-7-3-x-and-firepower-extensible-operating-system-fxos-2-13-x"
+  ],
+  "FTD 7.7": [
+    "cisco:software:secure-firewall-threat-defense-ftd-ftdv-7-7-x-secure-firewall-management-center-fmc-fmcv-7-7-x-and-secure-firewall-extensible-operating-system-fxos-2-17-x"
+  ],
+  "FXOS 2.10": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "FXOS 2.11": [
+    "cisco:software:firepower-threat-defense-ftd-7-1-x-firepower-management-center-fmc-7-1-x-adaptive-security-appliance-asa-9-17-x-and-firepower-extensible-operating-system-fxos-2-11-x"
+  ],
+  "FXOS 2.12": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "FXOS 2.13": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-3-x-firepower-management-center-fmc-fmcv-7-3-x-and-firepower-extensible-operating-system-fxos-2-13-x"
+  ],
+  "FXOS 2.17": [
+    "cisco:software:secure-firewall-threat-defense-ftd-ftdv-7-7-x-secure-firewall-management-center-fmc-fmcv-7-7-x-and-secure-firewall-extensible-operating-system-fxos-2-17-x"
+  ],
+  "FXOS 2.2": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "FXOS 2.3": [
+    "cisco:software:firepower-extensible-operating-system-fxos-2-3-x"
+  ],
+  "FXOS 2.4": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "FXOS 2.4.1": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "FXOS 2.6": [
+    "cisco:software:firepower-threat-defense-ftd-6-4-x-firepower-management-center-fmc-6-4-x-and-firepower-extensible-operating-system-fxos-2-6-x"
+  ],
+  "FXOS 2.7": [
+    "cisco:software:firepower-threat-defense-ftd-6-5-x-firepower-management-center-fmc-6-5-x-and-firepower-extensible-operating-system-fxos-2-7-x"
+  ],
+  "FXOS 2.8": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-6-6-x-firepower-management-center-fmc-fmcv-6-6-x-and-firepower-extensible-operating-system-fxos-2-8-x"
+  ],
+  "FXOS 2.9": [
+    "cisco:software:firepower-threat-defense-ftd-6-7-firepower-management-center-fmc-6-7-and-firepower-extensible-operating-system-fxos-2-9-x"
+  ],
+  "K2-SERIES": [
+    "palo-alto-networks:hardware:k2-series"
+  ],
+  "L-ASA-UC-100": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA-UC-1000": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA-UC-2000": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA-UC-250": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA-UC-3000": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA-UC-50": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA-UC-500": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA-UC-750": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5505-ME-K8": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "L-ASA5505-P-3Y": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "L-ASA5505-P-5Y": [
+    "cisco:hardware:asa-5505-adaptive-security-appliance"
+  ],
+  "L-ASA5506H-SEC-PL": [
+    "cisco:hardware:asa5506-series-security-appliance-with-asa-software"
+  ],
+  "L-ASA5508-AMP-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5508-P-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5508-TA-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5508-TAC-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5508-TAM-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5508-TAMC-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5508-URL-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5508T-AMP-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5508T-T-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5508T-TC-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5508T-TM-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5508T-TMC-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5508T-URL-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5512-AMP-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-AMP-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-ME-K8": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-ME-K9": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-P-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-P-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-PN-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-PN-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-TA-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-TA-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-TAC-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-TAC-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-TAM-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-TAM-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-TAMC-3PR": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-TAMC-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-TAMC-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-URL-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512-URL-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512T-AMP-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512T-AMP-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512T-T-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512T-T-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512T-TC-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512T-TC-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512T-TM-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512T-TM-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512T-TMC-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512T-TMC-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512T-TP-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512T-TP-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512T-URL-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5512T-URL-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-AMP-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-AMP-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-P-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-P-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-PN-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-PN-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-TA-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-TA-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-TAC-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-TAC-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-TAM-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-TAM-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-TAMC-3PR": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-TAMC-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-TAMC-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-URL-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515-URL-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515T-AMP-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515T-AMP-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515T-T-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515T-T-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515T-TC-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515T-TC-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515T-TM-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515T-TM-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515T-TMC-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515T-TMC-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515T-TP-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515T-TP-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515T-URL-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5515T-URL-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-ASA5516-AMP-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5516-P-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5516-TA-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5516-TAC-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5516-TAM-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5516-TAMC-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5516-URL-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5516T-AMP-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5516T-T-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5516T-TC-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5516T-TM-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5516T-TMC-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5516T-URL-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-ASA5525-AMP-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5525-ME-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5525-ME-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5525-TA-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5525-TAC-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5525-TAM-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5525-TAMC-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5525-URL-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5525T-AMP-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5525T-BASE": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5525T-T-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5525T-TC-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5525T-TM-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5525T-TMC-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5525T-URL-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545-AMP-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545-ME-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545-ME-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545-TA-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545-TAC-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545-TAM-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545-TAMC-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545-URL-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545T-AMP-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545T-BASE": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545T-T-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545T-TC-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545T-TM-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545T-TMC-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5545T-URL-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555-AMP-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555-ME-K8": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555-ME-K9": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555-TA-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555-TAC-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555-TAM-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555-TAMC-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555-URL-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555T-AMP-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555T-BASE": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555T-T-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555T-TC-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555T-TM-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555T-TMC-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-ASA5555T-URL-5Y": [
+    "cisco:hardware:asa5525-asa5545-asa5555-series-security-appliance-5-yr-subscriptions"
+  ],
+  "L-F9K-ASA": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-F9K-ASA-BPU-K9": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-F9K-ASA-CAR": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-F9K-ASA-ENCR-K9": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-F9K-ASA-PU-K9": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-F9K-ASA-SC-10": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-FPR2100-ASA": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2110-P-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2110-PN-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2110T-AMP-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2110T-T-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2110T-TC-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2110T-TM-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2110T-TMC-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2110T-URL-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2120-P-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2120-PN-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2120T-AMP-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2120T-T-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2120T-TC-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2120T-TM-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2120T-TMC-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2120T-URL-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2130-P-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2130-PN-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2130T-AMP-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2130T-T-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2130T-TC-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2130T-TM-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2130T-TMC-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2130T-URL-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2140-P-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2140-PN-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2140T-AMP-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2140T-T-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2140T-TC-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2140T-TM-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2140T-TMC-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2140T-URL-5Y": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2K-ASA-BPU": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2K-ASASC-10": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2K-ASASC-5": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2K-ENC-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2K-TD-ENC-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR2K-TD-ULR-K9": [
+    "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR4100-ASA": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR4110-P-5Y": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR4110T-AMP-5Y": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR4110T-T-5Y": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR4110T-TC-5Y": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR4110T-TM-5Y": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR4110T-TMC-1PR": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR4110T-TMC-5Y": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR4110T-URL-5Y": [
+    "cisco:hardware:firepower-4110-series-security-appliances-5-yr-subscriptions"
+  ],
+  "L-FPR4120-P-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4120T-AMP-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4120T-T-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4120T-TC-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4120T-TM-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4120T-TMC-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4120T-URL-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4140-P-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4140T-AMP-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4140T-T-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4140T-TC-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4140T-TM-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4140T-TMC-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4140T-URL-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4150-P-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4150T-AMP-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4150T-T-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4150T-TC-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4150T-TM-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4150T-TMC-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4150T-URL-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR4K-ASA": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR4K-ASA-BPU": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR4K-ASA-CAR": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR4K-ASA-PU-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR4K-ASA-SC-10": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR4K-ASAENCR-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR4K-ASASC-10": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR4K-ASASC-230": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR4K-ASASC-250": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR4K-ENC-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR4K-ENCR-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR4K-MI-LIC": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR4K-TD-ENC-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR4K-TD-ULR-K9": [
+    "cisco:hardware:firepower-4100-series-security-appliances"
+  ],
+  "L-FPR9K-24T-AMP-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-24T-T-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-24T-TC-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-24T-TM-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-24T-TMC-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-24T-URL-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-36T-AMP-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-36T-T-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-36T-TC-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-36T-TM-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-36T-TMC-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-36T-URL-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-44T-AMP-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-44T-T-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-44T-TC-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-44T-TM-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-44T-TMC-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-44T-URL-5Y": [
+    "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
+  ],
+  "L-FPR9K-ASA": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-FPR9K-ASA-CAR": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-FPR9K-ASA-PU": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-FPR9K-ASA-SC-10": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-FPR9K-ASAENC-K9": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-FPR9K-ASAENCR-K9": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-FPR9K-ASASC-250": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-FPR9K-FXOS": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-FPR9K-MI-LIC": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-FPR9K-TD-BASE": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-FPR9K-TD-ENC-K9": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-FPR9K-TD-ULR-K9": [
+    "cisco:hardware:firepower-9300-series-security-appliances"
+  ],
+  "L-S-ASA5508-P-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-S-ASA5508-PN-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-S-ASA5508-TA-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-S-ASA5508-TAC-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-S-ASA5508-TAM-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-S-ASA5508-TAMC5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-S-ASA5512-P-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512-P-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512-PN-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512-PN-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512-TA-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512-TA-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512-TAC-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512-TAC-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512-TAM-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512-TAM-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512-TAMC3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512-TAMC5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512T-T-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512T-T-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512T-TC-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512T-TC-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512T-TM-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512T-TM-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512T-TMC3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5512T-TMC5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515-P-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515-P-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515-PN-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515-PN-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515-TA-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515-TA-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515-TAC-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515-TAC-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515-TAM-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515-TAM-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515-TAMC3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515-TAMC5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515T-T-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515T-T-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515T-TC-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515T-TC-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515T-TM-3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515T-TM-5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515T-TMC3Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5515T-TMC5Y": [
+    "cisco:hardware:asa-5512-x-and-asa-5515-x"
+  ],
+  "L-S-ASA5516-P-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-S-ASA5516-PN-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-S-ASA5516-TA-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-S-ASA5516-TAC-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-S-ASA5516-TAM-5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "L-S-ASA5516-TAMC5Y": [
+    "cisco:hardware:asa5508-and-asa5516-series-security-appliance-and-5-yr-subscriptions"
+  ],
+  "LEGACY VDOM SKUS": [
+    "fortinet:hardware:legacy-vdom-skus"
+  ],
+  "MX100-HW": [
+    "cisco-meraki:hardware:mx100-hw"
+  ],
+  "MX400-HW": [
+    "cisco-meraki:hardware:mx400-hw"
+  ],
+  "MX50-HW": [
+    "cisco-meraki:hardware:mx50-hw"
+  ],
+  "MX60-HW": [
+    "cisco-meraki:hardware:mx60-hw"
+  ],
+  "MX600-HW": [
+    "cisco-meraki:hardware:mx600-hw"
+  ],
+  "MX60W-HW": [
+    "cisco-meraki:hardware:mx60w-hw"
+  ],
+  "MX64-HW": [
+    "cisco-meraki:hardware:mx64-hw-mx64w-hw"
+  ],
+  "MX64-HW, MX64W-HW": [
+    "cisco-meraki:hardware:mx64-hw-mx64w-hw"
+  ],
+  "MX64W-HW": [
+    "cisco-meraki:hardware:mx64-hw-mx64w-hw"
+  ],
+  "MX65-HW": [
+    "cisco-meraki:hardware:mx65-hw-mx65w-hw"
+  ],
+  "MX65-HW, MX65W-HW": [
+    "cisco-meraki:hardware:mx65-hw-mx65w-hw"
+  ],
+  "MX65W-HW": [
+    "cisco-meraki:hardware:mx65-hw-mx65w-hw"
+  ],
+  "MX67C-HW-NA": [
+    "cisco-meraki:hardware:mx67c-hw-na-mx67c-hw-ww-mx67c-na-mx67c-ww"
+  ],
+  "MX67C-HW-NA, MX67C-HW-WW, MX67C-NA, MX67C-WW": [
+    "cisco-meraki:hardware:mx67c-hw-na-mx67c-hw-ww-mx67c-na-mx67c-ww"
+  ],
+  "MX67C-HW-WW": [
+    "cisco-meraki:hardware:mx67c-hw-na-mx67c-hw-ww-mx67c-na-mx67c-ww"
+  ],
+  "MX67C-NA": [
+    "cisco-meraki:hardware:mx67c-hw-na-mx67c-hw-ww-mx67c-na-mx67c-ww"
+  ],
+  "MX67C-WW": [
+    "cisco-meraki:hardware:mx67c-hw-na-mx67c-hw-ww-mx67c-na-mx67c-ww"
+  ],
+  "MX68CW-HW-NA": [
+    "cisco-meraki:hardware:mx68cw-hw-na-mx68cw-hw-ww-mx68cw-na-mx68cw-ww"
+  ],
+  "MX68CW-HW-NA, MX68CW-HW-WW, MX68CW-NA, MX68CW-WW": [
+    "cisco-meraki:hardware:mx68cw-hw-na-mx68cw-hw-ww-mx68cw-na-mx68cw-ww"
+  ],
+  "MX68CW-HW-WW": [
+    "cisco-meraki:hardware:mx68cw-hw-na-mx68cw-hw-ww-mx68cw-na-mx68cw-ww"
+  ],
+  "MX68CW-NA": [
+    "cisco-meraki:hardware:mx68cw-hw-na-mx68cw-hw-ww-mx68cw-na-mx68cw-ww"
+  ],
+  "MX68CW-WW": [
+    "cisco-meraki:hardware:mx68cw-hw-na-mx68cw-hw-ww-mx68cw-na-mx68cw-ww"
+  ],
+  "MX70-HW": [
+    "cisco-meraki:hardware:mx70-hw"
+  ],
+  "MX80-HW": [
+    "cisco-meraki:hardware:mx80-hw"
+  ],
+  "MX84-HW": [
+    "cisco-meraki:hardware:mx84-hw"
+  ],
+  "MX90-HW": [
+    "cisco-meraki:hardware:mx90-hw"
+  ],
+  "PA-200": [
+    "palo-alto-networks:hardware:pa-200"
+  ],
+  "PA-2000": [
+    "palo-alto-networks:hardware:pa-2000-series"
+  ],
+  "PA-2000 SERIES": [
+    "palo-alto-networks:hardware:pa-2000-series"
+  ],
+  "PA-2020": [
+    "palo-alto-networks:hardware:pa-2000-series"
+  ],
+  "PA-2050": [
+    "palo-alto-networks:hardware:pa-2000-series"
+  ],
+  "PA-220": [
+    "palo-alto-networks:hardware:pa-220"
+  ],
+  "PA-220R": [
+    "palo-alto-networks:hardware:pa-220r"
+  ],
+  "PA-3000": [
+    "palo-alto-networks:hardware:pa-3000-series"
+  ],
+  "PA-3000 SERIES": [
+    "palo-alto-networks:hardware:pa-3000-series"
+  ],
+  "PA-3020": [
+    "palo-alto-networks:hardware:pa-3000-series"
+  ],
+  "PA-3050": [
+    "palo-alto-networks:hardware:pa-3000-series"
+  ],
+  "PA-3060": [
+    "palo-alto-networks:hardware:pa-3000-series"
+  ],
+  "PA-3200": [
+    "palo-alto-networks:hardware:pa-3200-series"
+  ],
+  "PA-3200 SERIES": [
+    "palo-alto-networks:hardware:pa-3200-series"
+  ],
+  "PA-3220": [
+    "palo-alto-networks:hardware:pa-3200-series"
+  ],
+  "PA-3220-ZTP": [
+    "palo-alto-networks:hardware:pa-3200-series"
+  ],
+  "PA-3250": [
+    "palo-alto-networks:hardware:pa-3200-series"
+  ],
+  "PA-3250-ZTP": [
+    "palo-alto-networks:hardware:pa-3200-series"
+  ],
+  "PA-3260": [
+    "palo-alto-networks:hardware:pa-3200-series"
+  ],
+  "PA-3260-ZTP": [
+    "palo-alto-networks:hardware:pa-3200-series"
+  ],
+  "PA-4000": [
+    "palo-alto-networks:hardware:pa-4000-series"
+  ],
+  "PA-4000 SERIES": [
+    "palo-alto-networks:hardware:pa-4000-series"
+  ],
+  "PA-4020": [
+    "palo-alto-networks:hardware:pa-4000-series"
+  ],
+  "PA-4050": [
+    "palo-alto-networks:hardware:pa-4000-series"
+  ],
+  "PA-4060": [
+    "palo-alto-networks:hardware:pa-4000-series"
+  ],
+  "PA-500": [
+    "palo-alto-networks:hardware:pa-500"
+  ],
+  "PA-5000": [
+    "palo-alto-networks:hardware:pa-5000-series"
+  ],
+  "PA-5000 SERIES": [
+    "palo-alto-networks:hardware:pa-5000-series"
+  ],
+  "PA-5020": [
+    "palo-alto-networks:hardware:pa-5000-series"
+  ],
+  "PA-5050": [
+    "palo-alto-networks:hardware:pa-5000-series"
+  ],
+  "PA-5060": [
+    "palo-alto-networks:hardware:pa-5000-series"
+  ],
+  "PA-5200": [
+    "palo-alto-networks:hardware:pa-5200-series"
+  ],
+  "PA-5200 SERIES": [
+    "palo-alto-networks:hardware:pa-5200-series"
+  ],
+  "PA-5220": [
+    "palo-alto-networks:hardware:pa-5200-series"
+  ],
+  "PA-5250": [
+    "palo-alto-networks:hardware:pa-5200-series"
+  ],
+  "PA-5260": [
+    "palo-alto-networks:hardware:pa-5200-series"
+  ],
+  "PA-5280": [
+    "palo-alto-networks:hardware:pa-5200-series"
+  ],
+  "PA-5280-K2": [
+    "palo-alto-networks:hardware:k2-series"
+  ],
+  "PA-5450": [
+    "palo-alto-networks:hardware:pa-5450-series"
+  ],
+  "PA-5450 SERIES": [
+    "palo-alto-networks:hardware:pa-5450-series"
+  ],
+  "PA-7000": [
+    "palo-alto-networks:hardware:pa-7000-series"
+  ],
+  "PA-7000 SERIES": [
+    "palo-alto-networks:hardware:pa-7000-series"
+  ],
+  "PA-7000-20G-NPC": [
+    "palo-alto-networks:hardware:pa-7000-20g-npc"
+  ],
+  "PA-7000-20GQ-NPC": [
+    "palo-alto-networks:hardware:pa-7000-20g-npc"
+  ],
+  "PA-7000-20GQXM-NPC": [
+    "palo-alto-networks:hardware:pa-7000-20gxm-npc"
+  ],
+  "PA-7000-20GXM-NPC": [
+    "palo-alto-networks:hardware:pa-7000-20gxm-npc"
+  ],
+  "PA-7000-LPC": [
+    "palo-alto-networks:hardware:pa-7050-smc"
+  ],
+  "PA-7050-K2": [
+    "palo-alto-networks:hardware:k2-series"
+  ],
+  "PA-7050-SMC": [
+    "palo-alto-networks:hardware:pa-7050-smc"
+  ],
+  "PA-7080-K2": [
+    "palo-alto-networks:hardware:k2-series"
+  ],
+  "PA-7080-SMC": [
+    "palo-alto-networks:hardware:pa-7050-smc"
+  ],
+  "PA-800": [
+    "palo-alto-networks:hardware:pa-800-series"
+  ],
+  "PA-800 SERIES": [
+    "palo-alto-networks:hardware:pa-800-series"
+  ],
+  "PA-820": [
+    "palo-alto-networks:hardware:pa-800-series"
+  ],
+  "PA-820-ZTP": [
+    "palo-alto-networks:hardware:pa-800-series"
+  ],
+  "PA-850": [
+    "palo-alto-networks:hardware:pa-800-series"
+  ],
+  "PA-850-ZTP": [
+    "palo-alto-networks:hardware:pa-800-series"
+  ],
+  "PAN-2.5IN-HDD-2TB-PAIR": [
+    "palo-alto-networks:hardware:pan-2-5in-hdd-2tb-pair"
+  ],
+  "PAN-OS 1.3": [
+    "palo-alto-networks:software:pan-os-1-3"
+  ],
+  "PAN-OS 10.0": [
+    "palo-alto-networks:software:pan-os-10-0"
+  ],
+  "PAN-OS 10.1": [
+    "palo-alto-networks:software:pan-os-10-1"
+  ],
+  "PAN-OS 10.2": [
+    "palo-alto-networks:software:pan-os-10-2"
+  ],
+  "PAN-OS 11.0": [
+    "palo-alto-networks:software:pan-os-11-0"
+  ],
+  "PAN-OS 11.1": [
+    "palo-alto-networks:software:pan-os-11-1"
+  ],
+  "PAN-OS 11.2": [
+    "palo-alto-networks:software:pan-os-11-2"
+  ],
+  "PAN-OS 12.1": [
+    "palo-alto-networks:software:pan-os-12-1"
+  ],
+  "PAN-OS 12.2": [
+    "palo-alto-networks:software:pan-os-12-2"
+  ],
+  "PAN-OS 2.0": [
+    "palo-alto-networks:software:pan-os-2-0"
+  ],
+  "PAN-OS 2.1": [
+    "palo-alto-networks:software:pan-os-2-1"
+  ],
+  "PAN-OS 3.0": [
+    "palo-alto-networks:software:pan-os-3-0"
+  ],
+  "PAN-OS 3.1": [
+    "palo-alto-networks:software:pan-os-3-1"
+  ],
+  "PAN-OS 4.0": [
+    "palo-alto-networks:software:pan-os-4-0"
+  ],
+  "PAN-OS 4.1": [
+    "palo-alto-networks:software:pan-os-4-1"
+  ],
+  "PAN-OS 5.0": [
+    "palo-alto-networks:software:pan-os-5-0"
+  ],
+  "PAN-OS 5.1 (PANORAMA ONLY)": [
+    "palo-alto-networks:software:pan-os-5-1-panorama-only"
+  ],
+  "PAN-OS 6.0": [
+    "palo-alto-networks:software:pan-os-6-0"
+  ],
+  "PAN-OS 6.1": [
+    "palo-alto-networks:software:pan-os-6-1"
+  ],
+  "PAN-OS 7.0": [
+    "palo-alto-networks:software:pan-os-7-0"
+  ],
+  "PAN-OS 7.1": [
+    "palo-alto-networks:software:pan-os-7-1"
+  ],
+  "PAN-OS 8.0": [
+    "palo-alto-networks:software:pan-os-8-0"
+  ],
+  "PAN-OS 8.1": [
+    "palo-alto-networks:software:pan-os-8-1"
+  ],
+  "PAN-OS 9.0": [
+    "palo-alto-networks:software:pan-os-9-0"
+  ],
+  "PAN-OS 9.0-XFR (VM-SERIES ONLY)": [
+    "palo-alto-networks:software:pan-os-9-0-xfr-vm-series-only"
+  ],
+  "PAN-OS 9.1": [
+    "palo-alto-networks:software:pan-os-9-1"
+  ],
+  "PAN-PA-410": [
+    "palo-alto-networks:hardware:pan-pa-410"
+  ],
+  "PAN-PA-415": [
+    "palo-alto-networks:hardware:pan-pa-410"
+  ],
+  "PAN-PA-440": [
+    "palo-alto-networks:hardware:pan-pa-440"
+  ],
+  "PAN-PA-445": [
+    "palo-alto-networks:hardware:pan-pa-440"
+  ],
+  "PAN-PA-450": [
+    "palo-alto-networks:hardware:pan-pa-440"
+  ],
+  "PAN-PA-455": [
+    "palo-alto-networks:hardware:pan-pa-440"
+  ],
+  "PAN-PA-460": [
+    "palo-alto-networks:hardware:pan-pa-440"
+  ],
+  "PAN-PA-5400-DPC-A": [
+    "palo-alto-networks:hardware:pa-5450-series"
+  ],
+  "PAN-PA-5400-MPC-A": [
+    "palo-alto-networks:hardware:pa-5450-series"
+  ],
+  "PAN-PA-5400-NC-A": [
+    "palo-alto-networks:hardware:pa-5450-series"
+  ],
+  "PAN-PA-5450-AC-SYS": [
+    "palo-alto-networks:hardware:pa-5450-series"
+  ],
+  "PAN-PA-5450-DC-SYS": [
+    "palo-alto-networks:hardware:pa-5450-series"
+  ],
+  "PAN-PA-7000-100G-NPC-A": [
+    "palo-alto-networks:hardware:pa-7000-series"
+  ],
+  "PAN-PA-7000-DPC-A": [
+    "palo-alto-networks:hardware:pa-7000-series"
+  ],
+  "PAN-PA-7000-LFC-A": [
+    "palo-alto-networks:hardware:pa-7000-series"
+  ],
+  "PAN-PA-7000-LFC-A-SYS-UPG": [
+    "palo-alto-networks:hardware:pa-7000-series"
+  ],
+  "PAN-PA-7050-AC-SYS": [
+    "palo-alto-networks:hardware:pa-7000-series"
+  ],
+  "PAN-PA-7050-DC-SYS": [
+    "palo-alto-networks:hardware:pa-7000-series"
+  ],
+  "PAN-PA-7050-SMC-B": [
+    "palo-alto-networks:hardware:pa-7000-series"
+  ],
+  "PAN-PA-7050-SMC-B-SYS-UPG": [
+    "palo-alto-networks:hardware:pa-7000-series"
+  ],
+  "PAN-PA-7080-AC-SYS": [
+    "palo-alto-networks:hardware:pa-7000-series"
+  ],
+  "PAN-PA-7080-DC-SYS": [
+    "palo-alto-networks:hardware:pa-7000-series"
+  ],
+  "PAN-PA-7080-SMC-B": [
+    "palo-alto-networks:hardware:pa-7000-series"
+  ],
+  "PAN-PA-7080-SMC-B-SYS-UPG": [
+    "palo-alto-networks:hardware:pa-7000-series"
+  ],
+  "PAN-QSFP-40GBASE-LM4": [
+    "palo-alto-networks:hardware:pan-qsfp-40gbase-lm4"
+  ],
+  "RTM-XB2 MODULE": [
+    "fortinet:hardware:rtm-xb2-module"
+  ],
+  "RTM-XD2 MODULE": [
+    "fortinet:hardware:rtm-xd2-module"
+  ],
+  "SECURE FIREWALL THREAT DEFENSE (FTD/FTDV) 7.7(X), SECURE FIREWALL MANAGEMENT CENTER (FMC/FMCV) 7.7(X) AND SECURE FIREWALL EXTENSIBLE OPERATING SYSTEM (FXOS) 2.17(X)": [
+    "cisco:software:secure-firewall-threat-defense-ftd-ftdv-7-7-x-secure-firewall-management-center-fmc-fmcv-7-7-x-and-secure-firewall-extensible-operating-system-fxos-2-17-x"
+  ],
+  "SF-4KFXS2.10.1A-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-9KFXS2.10.1A-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-ASA-FP6.2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-ASA-K-TD6.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-ASA-K-TD6.6-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-6-6-x-firepower-management-center-fmc-fmcv-6-6-x-and-firepower-extensible-operating-system-fxos-2-8-x"
+  ],
+  "SF-ASA-K-TD6.7-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-7-firepower-management-center-fmc-6-7-and-firepower-extensible-operating-system-fxos-2-9-x"
+  ],
+  "SF-ASA-TD6.2-K9": [
+    "cisco:software:firepower-threat-defense-versions-6-2-0-and-6-2-1"
+  ],
+  "SF-ASA-TD6.2.1-K9": [
+    "cisco:software:firepower-threat-defense-versions-6-2-0-and-6-2-1"
+  ],
+  "SF-ASA-TD6.2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-ASA-TD6.2.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "SF-ASA-X-TD6.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-ASAK-FP6.2.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "SF-ASAX-FP6.2.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "SF-F1200-TD7.7-K9": [
+    "cisco:software:secure-firewall-threat-defense-ftd-ftdv-7-7-x-secure-firewall-management-center-fmc-fmcv-7-7-x-and-secure-firewall-extensible-operating-system-fxos-2-17-x"
+  ],
+  "SF-F1K-TD6.4-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-4-x-firepower-management-center-fmc-6-4-x-and-firepower-extensible-operating-system-fxos-2-6-x"
+  ],
+  "SF-F1K-TD6.5-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-5-x-firepower-management-center-fmc-6-5-x-and-firepower-extensible-operating-system-fxos-2-7-x"
+  ],
+  "SF-F1K-TD6.6-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-6-6-x-firepower-management-center-fmc-fmcv-6-6-x-and-firepower-extensible-operating-system-fxos-2-8-x"
+  ],
+  "SF-F1K-TD6.7-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-7-firepower-management-center-fmc-6-7-and-firepower-extensible-operating-system-fxos-2-9-x"
+  ],
+  "SF-F1K-TD7.0.0-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F1K-TD7.0.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F1K-TD7.0.5-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F1K-TD7.1.0-K9": [
+    "cisco:software:firepower-threat-defense-ftd-7-1-x-firepower-management-center-fmc-7-1-x-adaptive-security-appliance-asa-9-17-x-and-firepower-extensible-operating-system-fxos-2-11-x"
+  ],
+  "SF-F1K-TD7.2.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F1K-TD7.2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F1K-TD7.2.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F1K-TD7.2.4-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F1K-TD7.2.5-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F1K-TD7.2.8-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F2K-FXOS2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "SF-F2K-TD6.2.1-K9": [
+    "cisco:software:firepower-threat-defense-versions-6-2-0-and-6-2-1"
+  ],
+  "SF-F2K-TD6.2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-F2K-TD6.2.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "SF-F2K-TD6.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-F2K-TD6.4-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-4-x-firepower-management-center-fmc-6-4-x-and-firepower-extensible-operating-system-fxos-2-6-x"
+  ],
+  "SF-F2K-TD6.5-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-5-x-firepower-management-center-fmc-6-5-x-and-firepower-extensible-operating-system-fxos-2-7-x"
+  ],
+  "SF-F2K-TD6.6-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-6-6-x-firepower-management-center-fmc-fmcv-6-6-x-and-firepower-extensible-operating-system-fxos-2-8-x"
+  ],
+  "SF-F2K-TD6.7-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-7-firepower-management-center-fmc-6-7-and-firepower-extensible-operating-system-fxos-2-9-x"
+  ],
+  "SF-F2K-TD7.0.0-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F2K-TD7.0.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F2K-TD7.0.5-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F2K-TD7.1.0-K9": [
+    "cisco:software:firepower-threat-defense-ftd-7-1-x-firepower-management-center-fmc-7-1-x-adaptive-security-appliance-asa-9-17-x-and-firepower-extensible-operating-system-fxos-2-11-x"
+  ],
+  "SF-F2K-TD7.2.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F2K-TD7.2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F2K-TD7.2.4-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F2K-TD7.2.5-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F2K-TD7.2.8-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F3K-TD7.1.0-K9": [
+    "cisco:software:firepower-threat-defense-ftd-7-1-x-firepower-management-center-fmc-7-1-x-adaptive-security-appliance-asa-9-17-x-and-firepower-extensible-operating-system-fxos-2-11-x"
+  ],
+  "SF-F3K-TD7.2.0-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F3K-TD7.2.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F3K-TD7.2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F3K-TD7.2.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F3K-TD7.2.4-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F3K-TD7.2.5-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F3K-TD7.2.8-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F3K-TD7.3.0-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-3-x-firepower-management-center-fmc-fmcv-7-3-x-and-firepower-extensible-operating-system-fxos-2-13-x"
+  ],
+  "SF-F3K-TD7.3.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-3-x-firepower-management-center-fmc-fmcv-7-3-x-and-firepower-extensible-operating-system-fxos-2-13-x"
+  ],
+  "SF-F4K-FXOS-2.3-K9": [
+    "cisco:software:firepower-extensible-operating-system-fxos-2-3-x"
+  ],
+  "SF-F4K-TD6.2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-F4K-TD6.2.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "SF-F4K-TD6.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-F4K-TD6.4-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-4-x-firepower-management-center-fmc-6-4-x-and-firepower-extensible-operating-system-fxos-2-6-x"
+  ],
+  "SF-F4K-TD6.5-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-5-x-firepower-management-center-fmc-6-5-x-and-firepower-extensible-operating-system-fxos-2-7-x"
+  ],
+  "SF-F4K-TD6.6-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-6-6-x-firepower-management-center-fmc-fmcv-6-6-x-and-firepower-extensible-operating-system-fxos-2-8-x"
+  ],
+  "SF-F4K-TD6.7-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-7-firepower-management-center-fmc-6-7-and-firepower-extensible-operating-system-fxos-2-9-x"
+  ],
+  "SF-F4K-TD7.0.0-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F4K-TD7.0.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F4K-TD7.0.5-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F4K-TD7.1.0-K9": [
+    "cisco:software:firepower-threat-defense-ftd-7-1-x-firepower-management-center-fmc-7-1-x-adaptive-security-appliance-asa-9-17-x-and-firepower-extensible-operating-system-fxos-2-11-x"
+  ],
+  "SF-F4K-TD7.2.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F4K-TD7.2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F4K-TD7.2.4-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F4K-TD7.2.5-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F4K-TD7.2.8-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F4KFXOS2.3.2-K9": [
+    "cisco:software:firepower-extensible-operating-system-fxos-2-3-x"
+  ],
+  "SF-F4KFXOS2.4.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-F4KFXOS2.6.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-4-x-firepower-management-center-fmc-6-4-x-and-firepower-extensible-operating-system-fxos-2-6-x"
+  ],
+  "SF-F4KFXOS2.7.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-5-x-firepower-management-center-fmc-6-5-x-and-firepower-extensible-operating-system-fxos-2-7-x"
+  ],
+  "SF-F4KFXOS2.8.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-6-6-x-firepower-management-center-fmc-fmcv-6-6-x-and-firepower-extensible-operating-system-fxos-2-8-x"
+  ],
+  "SF-F4KFXOS2.9.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-7-firepower-management-center-fmc-6-7-and-firepower-extensible-operating-system-fxos-2-9-x"
+  ],
+  "SF-F4KFXS2.10.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F4KFXS2.10.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F4KFXS2.11.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-7-1-x-firepower-management-center-fmc-7-1-x-adaptive-security-appliance-asa-9-17-x-and-firepower-extensible-operating-system-fxos-2-11-x"
+  ],
+  "SF-F4KFXS2.12.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F4KFXS2.12.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F9K-FXOS-2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "SF-F9K-FXOS-2.3-K9": [
+    "cisco:software:firepower-extensible-operating-system-fxos-2-3-x"
+  ],
+  "SF-F9K-TD-6.2.1-K9": [
+    "cisco:software:firepower-threat-defense-versions-6-2-0-and-6-2-1"
+  ],
+  "SF-F9K-TD-6.2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-F9K-TD-6.2.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "SF-F9K-TD-6.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-F9K-TD-6.4-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-4-x-firepower-management-center-fmc-6-4-x-and-firepower-extensible-operating-system-fxos-2-6-x"
+  ],
+  "SF-F9K-TD-6.5-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-5-x-firepower-management-center-fmc-6-5-x-and-firepower-extensible-operating-system-fxos-2-7-x"
+  ],
+  "SF-F9K-TD6.2-K9": [
+    "cisco:software:firepower-threat-defense-versions-6-2-0-and-6-2-1"
+  ],
+  "SF-F9K-TD6.6-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-6-6-x-firepower-management-center-fmc-fmcv-6-6-x-and-firepower-extensible-operating-system-fxos-2-8-x"
+  ],
+  "SF-F9K-TD6.7-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-7-firepower-management-center-fmc-6-7-and-firepower-extensible-operating-system-fxos-2-9-x"
+  ],
+  "SF-F9K-TD7.0.0-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F9K-TD7.0.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F9K-TD7.0.5-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F9K-TD7.1.0-K9": [
+    "cisco:software:firepower-threat-defense-ftd-7-1-x-firepower-management-center-fmc-7-1-x-adaptive-security-appliance-asa-9-17-x-and-firepower-extensible-operating-system-fxos-2-11-x"
+  ],
+  "SF-F9K-TD7.2.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F9K-TD7.2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F9K-TD7.2.4-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F9K-TD7.2.5-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F9K-TD7.2.8-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F9KFXOS2.3.2-K9": [
+    "cisco:software:firepower-extensible-operating-system-fxos-2-3-x"
+  ],
+  "SF-F9KFXOS2.4.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-F9KFXOS2.6.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-4-x-firepower-management-center-fmc-6-4-x-and-firepower-extensible-operating-system-fxos-2-6-x"
+  ],
+  "SF-F9KFXOS2.7.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-5-x-firepower-management-center-fmc-6-5-x-and-firepower-extensible-operating-system-fxos-2-7-x"
+  ],
+  "SF-F9KFXOS2.8.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-6-6-x-firepower-management-center-fmc-fmcv-6-6-x-and-firepower-extensible-operating-system-fxos-2-8-x"
+  ],
+  "SF-F9KFXOS2.9.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-7-firepower-management-center-fmc-6-7-and-firepower-extensible-operating-system-fxos-2-9-x"
+  ],
+  "SF-F9KFXS2.10.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F9KFXS2.10.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-F9KFXS2.11.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-7-1-x-firepower-management-center-fmc-7-1-x-adaptive-security-appliance-asa-9-17-x-and-firepower-extensible-operating-system-fxos-2-11-x"
+  ],
+  "SF-F9KFXS2.12.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-F9KFXS2.12.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-FMC-6.2-K9": [
+    "cisco:software:firepower-threat-defense-versions-6-2-0-and-6-2-1"
+  ],
+  "SF-FMC-6.2.1-K9": [
+    "cisco:software:firepower-threat-defense-versions-6-2-0-and-6-2-1"
+  ],
+  "SF-FMC-6.2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-FMC-6.2.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "SF-FMC-6.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-FMC-6.4-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-4-x-firepower-management-center-fmc-6-4-x-and-firepower-extensible-operating-system-fxos-2-6-x"
+  ],
+  "SF-FMC-6.5-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-5-x-firepower-management-center-fmc-6-5-x-and-firepower-extensible-operating-system-fxos-2-7-x"
+  ],
+  "SF-FMC-6.6-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-6-6-x-firepower-management-center-fmc-fmcv-6-6-x-and-firepower-extensible-operating-system-fxos-2-8-x"
+  ],
+  "SF-FMC-6.7-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-7-firepower-management-center-fmc-6-7-and-firepower-extensible-operating-system-fxos-2-9-x"
+  ],
+  "SF-FMC-7.0.0-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-FMC-7.0.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-0-x-firepower-management-center-fmc-fmcv-7-0-x-and-firepower-extensible-operating-system-fxos-2-10-x"
+  ],
+  "SF-FMC-7.1.0-K9": [
+    "cisco:software:firepower-threat-defense-ftd-7-1-x-firepower-management-center-fmc-7-1-x-adaptive-security-appliance-asa-9-17-x-and-firepower-extensible-operating-system-fxos-2-11-x"
+  ],
+  "SF-FMC-7.2.4-K9": [
+    "cisco:software:firepower-threat-defense-ftd-ftdv-7-2-x-firepower-management-center-fmc-fmcv-7-2-x-and-firepower-extensible-operating-system-fxos-2-12-x"
+  ],
+  "SF-FMC750-6.2-K9": [
+    "cisco:software:firepower-threat-defense-versions-6-2-0-and-6-2-1"
+  ],
+  "SF-FP6.2.1-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "SF-FP6.2.3-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "SF-FPR-TD6.2-K9": [
+    "cisco:software:firepower-threat-defense-versions-6-2-0-and-6-2-1"
+  ],
+  "SF-FPR-TD6.2.1-K9": [
+    "cisco:software:firepower-threat-defense-versions-6-2-0-and-6-2-1"
+  ],
+  "SF-FPR-TD6.2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-2-6-3-x-firepower-extensible-operating-system-fxos-2-4-1-and-firepower-management-center-fmc-6-2-2-and-6-3-x"
+  ],
+  "SF-FXOS4K-2.2-K9": [
+    "cisco:software:firepower-threat-defense-ftd-6-2-3-firepower-management-center-fmc-6-2-3-and-firepower-extensible-operating-system-fxos-2-2-x"
+  ],
+  "VMX100": [
+    "cisco-meraki:hardware:vmx100"
+  ],
+  "Z1-HW": [
+    "cisco-meraki:hardware:z1-hw-us-uk-eu-au"
+  ],
+  "Z1-HW (US, UK, EU, AU)": [
+    "cisco-meraki:hardware:z1-hw-us-uk-eu-au"
+  ],
+  "Z3-HW": [
+    "cisco-meraki:hardware:z3-hw"
+  ],
+  "Z3C-HW-NA": [
+    "cisco-meraki:hardware:z3c-hw-na"
+  ],
+  "Z3C-HW-WW": [
+    "cisco-meraki:hardware:z3c-hw-ww"
+  ]
+}

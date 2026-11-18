@@ -1,0 +1,28 @@
+# Source configuration for eol-grabber.
+#
+# min_records: if a vendor's fetch returns fewer records than this, the run
+# keeps last week's data for that vendor and flags it in reports/fetch_health.txt
+# (catches a scraper that silently broke when a vendor redesigned a page).
+
+min_records:
+  fortinet: 400
+  paloalto: 30
+  meraki: 10
+  cisco: 15
+
+cisco:
+  # Cisco EoL listing pages to crawl for bulletin links.
+  listing_pages:
+    - https://www.cisco.com/c/en/us/products/security/firepower-ngfw/eos-eol-notice-listing.html
+    - https://www.cisco.com/c/en/us/products/security/asa-5500-series-next-generation-firewalls/eos-eol-notice-listing.html
+    - https://www.cisco.com/c/en/us/products/security/firepower-1000-series/eos-eol-notice-listing.html
+    - https://www.cisco.com/c/en/us/products/security/firepower-2100-series/eos-eol-notice-listing.html
+    - https://www.cisco.com/c/en/us/products/security/firepower-4100-series/eos-eol-notice-listing.html
+  # Bulletins Cisco doesn't link from those listings. Add full URLs here.
+  extra_bulletins:
+    # ASA 5506-X
+    - https://www.cisco.com/c/en/us/products/collateral/security/asa-5500-series-next-generation-firewalls/eos-eol-notice-c51-744797.html
+    # ASA 5508-X / 5516-X
+    - https://www.cisco.com/c/en/us/products/collateral/security/asa-5500-series-next-generation-firewalls/eos-eol-notice-c51-744798.html
+    # ASA 5525-X / 5545-X / 5555-X
+    - https://www.cisco.com/c/en/us/products/collateral/security/asa-firepower-services/eos-eol-notice-c51-743545.html

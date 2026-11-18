@@ -1,0 +1,66 @@
+name: Grab EOL data
+
+on:
+  schedule:
+    - cron: "29 11 * * 1"   # Mondays ~6:29 AM ET
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Run one vendor only (fortinet, paloalto, meraki, cisco). Blank = all."
+        default: ""
+  push:
+    branches: [main]
+    paths:
+      - "eol/**"
+      - "grab.py"
+      - "sources.yaml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: grab-eol
+  cancel-in-progress: false
+
+jobs:
+  grab:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      # A vendor that fails keeps last week's data; the step's exit code is
+      # saved so the run can still commit the vendors that worked.
+      - name: Fetch and build
+        id: grab
+        run: |
+          ARGS=""
+          if [ -n "${{ github.event.inputs.only }}" ]; then ARGS="--only ${{ github.event.inputs.only }}"; fi
+          set +e
+          python grab.py $ARGS
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Commit changes
+        run: |
+          git config user.name "eol-grabber"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data reports raw
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "EOL update $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Fail if any vendor failed
+        if: steps.grab.outputs.rc != '0'
+        run: |
+          cat reports/fetch_health.txt
+          echo "::error::One or more vendors failed. See reports/fetch_health.txt"
+          exit 1
