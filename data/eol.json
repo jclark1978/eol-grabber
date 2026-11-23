@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-18T00:55:44+00:00",
+  "generated_at": "2026-11-23T22:50:36+00:00",
   "vendors": [
     {
       "vendor": "Fortinet",
-      "fetched_at": "2026-11-18T00:55:18+00:00",
+      "fetched_at": "2026-11-23T22:50:36+00:00",
       "record_count": 560
     },
     {
@@ -12493,7 +12493,7 @@
       "models": [
         "FortiGate-600E"
       ],
-      "announced": "2026-11-14",
+      "announced": "2026-11-19",
       "end_of_sale": "2027-02-13",
       "end_of_engineering": null,
       "end_of_security_fixes": null,
@@ -12506,7 +12506,7 @@
         "Last Service Extension": "2031-02-13",
         "End of Support": "2032-02-13",
         "Last Supported Software Version": "N/A",
-        "feed_pubDate": "2026-11-14",
+        "feed_pubDate": "2026-11-19",
         "amended": false
       },
       "source_url": "https://support.fortinet.com/Information/ProductLifeCycle.aspx",
@@ -12609,7 +12609,7 @@
       "models": [
         "FortiGate-601E"
       ],
-      "announced": "2026-11-14",
+      "announced": "2026-11-23",
       "end_of_sale": "2027-02-13",
       "end_of_engineering": null,
       "end_of_security_fixes": null,
@@ -12622,8 +12622,8 @@
         "Last Service Extension": "2031-02-13",
         "End of Support": "2032-02-13",
         "Last Supported Software Version": "N/A",
-        "feed_pubDate": "2026-11-14",
-        "amended": true
+        "feed_pubDate": "2026-11-23",
+        "amended": false
       },
       "source_url": "https://support.fortinet.com/Information/ProductLifeCycle.aspx",
       "last_os_end_of_engineering": null

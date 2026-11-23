@@ -4,8 +4,8 @@
     <title>Fortinet Product Lifecycle (Hardware)</title>
     <link>https://support.fortinet.com/rss/</link>
     <description>Hardware Product Lifecycle information for Fortinet Products</description>
-    <lastBuildDate>Sat, 14 Nov 2026 23:10:31 -0800</lastBuildDate>
-    <a10:id>c135e491-8f66-4929-8338-8edde1108ae6</a10:id>
+    <lastBuildDate>Mon, 23 Nov 2026 12:33:44 -0800</lastBuildDate>
+    <a10:id>d1ada5f8-b1c2-4e72-86d6-74a2a7de987c</a10:id>
     <item>
       <guid isPermaLink="false">1432c6497f57567aaf62cf7b2d26467c83bc4cfd8fd6a3a54f9d47d3522ba774</guid>
       <link>https://support.fortinet.com/rss/</link>
@@ -6639,12 +6639,12 @@
       <a10:updated>2019-07-18T08:37:07-07:00</a10:updated>
     </item>
     <item>
-      <guid isPermaLink="false">a2dc8a011bbe98c441aa3881f07a4d5057928145f98e9c7f9a498b3613f75211</guid>
+      <guid isPermaLink="false">71fb4008acf590fd7c827c8d004eb25a1cdd4a9b0af32e0162ac548c55cd8650</guid>
       <link>https://support.fortinet.com/rss/</link>
       <title>FortiGate-600E</title>
       <description>Category: FortiGate, &lt;br/&gt;End of Order: 2027-02-13, &lt;br/&gt;Last Service Extension: 2031-02-13, &lt;br/&gt;End of Support: 2032-02-13, &lt;br/&gt;Last Supported Software Version: N/A</description>
-      <pubDate>Sat, 14 Nov 2026 23:10:30 -0800</pubDate>
-      <a10:updated>2026-11-14T23:10:30-08:00</a10:updated>
+      <pubDate>Thu, 19 Nov 2026 11:52:37 -0800</pubDate>
+      <a10:updated>2026-11-19T11:52:37-08:00</a10:updated>
     </item>
     <item>
       <guid isPermaLink="false">14c4658db9b11a1011784a25d9341496e75b08d19a0c48ea2934ebacc5e3be45</guid>
@@ -6671,12 +6671,20 @@
       <a10:updated>2026-01-31T00:10:25-08:00</a10:updated>
     </item>
     <item>
-      <guid isPermaLink="false">a2dc8a011bbe98c441aa3881f07a4d5057928145f98e9c7f9a498b3613f75211</guid>
+      <guid isPermaLink="false">1f057d97b9bd864d44464fe00d6ae883f5084d3c21e0ed3afc261df19dab2a44</guid>
+      <link>https://support.fortinet.com/rss/</link>
+      <title>FortiGate-601E</title>
+      <description>Category: FortiGate, &lt;br/&gt;End of Order: 2027-02-13, &lt;br/&gt;Last Service Extension: 2031-02-13, &lt;br/&gt;End of Support: 2032-02-13, &lt;br/&gt;Last Supported Software Version: N/A</description>
+      <pubDate>Mon, 23 Nov 2026 12:33:44 -0800</pubDate>
+      <a10:updated>2026-11-23T12:33:44-08:00</a10:updated>
+    </item>
+    <item>
+      <guid isPermaLink="false">8b97aea2c65ffb40137cac0fa5a88bbaf08f9530b6cc3cf3221607d64a058f28</guid>
       <link>https://support.fortinet.com/rss/</link>
       <title>FortiGate-601E #1</title>
       <description>Category: FortiGate, &lt;br/&gt;End of Order: 2027-02-13, &lt;br/&gt;Last Service Extension: 2031-02-13, &lt;br/&gt;End of Support: 2032-02-13, &lt;br/&gt;Last Supported Software Version: N/A</description>
-      <pubDate>Sat, 14 Nov 2026 23:10:30 -0800</pubDate>
-      <a10:updated>2026-11-14T23:10:30-08:00</a10:updated>
+      <pubDate>Thu, 19 Nov 2026 11:52:51 -0800</pubDate>
+      <a10:updated>2026-11-19T11:52:51-08:00</a10:updated>
     </item>
     <item>
       <guid isPermaLink="false">14c4658db9b11a1011784a25d9341496e75b08d19a0c48ea2934ebacc5e3be45</guid>

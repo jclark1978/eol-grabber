@@ -1,12 +1,7 @@
-# Milestones in the next 365 days (from 2026-11-18)
+# Milestones in the next 365 days (from 2026-11-23)
 
 | Date | Vendor | Product | Type | Milestone |
 |---|---|---|---|---|
-| 2026-11-18 | Cisco | Firepower Threat Defense (FTD/FTDv) 7.0(x), Firepower Management Center (FMC/FMCv) 7.0(x) and Firepower eXtensible Operating System (FXOS) 2.10(x) | software | End of Engineering |
-| 2026-11-18 | Cisco | Firepower Threat Defense (FTD/FTDv) 7.0(x), Firepower Management Center (FMC/FMCv) 7.0(x) and Firepower eXtensible Operating System (FXOS) 2.10(x) | software | End of Security Fixes |
-| 2026-11-18 | Cisco | Firepower Threat Defense (FTD/FTDv) 7.2(x), Firepower Management Center (FMC/FMCv) 7.2(x) and Firepower eXtensible Operating System (FXOS) 2.12(x) | software | End of Engineering |
-| 2026-11-18 | Cisco | Firepower Threat Defense (FTD/FTDv) 7.2(x), Firepower Management Center (FMC/FMCv) 7.2(x) and Firepower eXtensible Operating System (FXOS) 2.12(x) | software | End of Security Fixes |
-| 2026-11-22 | Palo Alto Networks | PA-5450 Series | hardware | End of Sale |
 | 2026-11-27 | Cisco Meraki | MX67C-HW-NA, MX67C-HW-WW, MX67C-NA, MX67C-WW | hardware | End of Sale |
 | 2026-11-27 | Cisco Meraki | MX68CW-HW-NA, MX68CW-HW-WW, MX68CW-NA, MX68CW-WW | hardware | End of Sale |
 | 2026-12-29 | Fortinet | FortiGate-60E | hardware | End of Support |
