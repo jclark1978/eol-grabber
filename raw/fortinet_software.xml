@@ -4,8 +4,8 @@
     <title>Fortinet Product Lifecycle (Software)</title>
     <link>https://support.fortinet.com/rss/</link>
     <description>Software Product Lifecycle information for Fortinet Products</description>
-    <lastBuildDate>Fri, 20 Nov 2026 05:23:12 -0800</lastBuildDate>
-    <a10:id>c0d88c24-d494-42ca-a958-8cfbdc537f01</a10:id>
+    <lastBuildDate>Fri, 27 Nov 2026 04:56:51 -0800</lastBuildDate>
+    <a10:id>1c769944-db07-4b90-be5f-1502cb8c3700</a10:id>
     <item>
       <guid isPermaLink="false">3734ae81b24dd1454b57e240c53c63b56ea58139ae1c83acb469bc96a65ba9fa</guid>
       <link>https://support.fortinet.com/rss/</link>
@@ -1733,6 +1733,14 @@
       <description>Release: 2026-04-23, &lt;br/&gt;End of Engineering Support: 2029-04-23, &lt;br/&gt;End of Support: 2030-10-23</description>
       <pubDate>Thu, 23 Apr 2026 12:09:02 -0700</pubDate>
       <a10:updated>2026-04-23T12:09:02-07:00</a10:updated>
+    </item>
+    <item>
+      <guid isPermaLink="false">bbaffdebcaf0169edfeaa96ef8a55a1f01605db0a41ac32c5d02a0f2d32073c6</guid>
+      <link>https://support.fortinet.com/rss/</link>
+      <title>FortiCentral 7.6</title>
+      <description>Release: 2026-11-26, &lt;br/&gt;End of Engineering Support: 2029-11-26, &lt;br/&gt;End of Support: 2031-05-26</description>
+      <pubDate>Fri, 27 Nov 2026 04:56:51 -0800</pubDate>
+      <a10:updated>2026-11-27T04:56:51-08:00</a10:updated>
     </item>
     <item>
       <guid isPermaLink="false">3734ae81b24dd1454b57e240c53c63b56ea58139ae1c83acb469bc96a65ba9fa</guid>

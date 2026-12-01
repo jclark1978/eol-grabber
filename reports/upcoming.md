@@ -1,9 +1,7 @@
-# Milestones in the next 365 days (from 2026-11-23)
+# Milestones in the next 365 days (from 2026-12-01)
 
 | Date | Vendor | Product | Type | Milestone |
 |---|---|---|---|---|
-| 2026-11-27 | Cisco Meraki | MX67C-HW-NA, MX67C-HW-WW, MX67C-NA, MX67C-WW | hardware | End of Sale |
-| 2026-11-27 | Cisco Meraki | MX68CW-HW-NA, MX68CW-HW-WW, MX68CW-NA, MX68CW-WW | hardware | End of Sale |
 | 2026-12-29 | Fortinet | FortiGate-60E | hardware | End of Support |
 | 2026-12-30 | Fortinet | FortiGate-VM00 | hardware | End of Support |
 | 2026-12-31 | Fortinet | FortiGate-1500D | hardware | End of Support |
@@ -79,3 +77,6 @@
 | 2027-09-29 | Cisco | Secure Firewall Threat Defense (FTD/FTDv) 7.7(x), Secure Firewall Management Center (FMC/FMCv) 7.7(x) and Secure Firewall eXtensible Operating System (FXOS) 2.17(x) | software | End of Engineering |
 | 2027-09-29 | Cisco | Secure Firewall Threat Defense (FTD/FTDv) 7.7(x), Secure Firewall Management Center (FMC/FMCv) 7.7(x) and Secure Firewall eXtensible Operating System (FXOS) 2.17(x) | software | End of Security Fixes |
 | 2027-10-14 | Fortinet | FortiGate-60E-POE | hardware | End of Support |
+| 2027-11-30 | Cisco | Firepower Threat Defense (FTD/FTDv) 7.0(x), Firepower Management Center (FMC/FMCv) 7.0(x) and Firepower eXtensible Operating System (FXOS) 2.10(x) | software | End of Support |
+| 2027-11-30 | Cisco | Firepower Threat Defense (FTD/FTDv) 7.2(x), Firepower Management Center (FMC/FMCv) 7.2(x) and Firepower eXtensible Operating System (FXOS) 2.12(x) | software | End of Support |
+| 2027-11-30 | Cisco | Firepower Threat Defense (FTD/FTDv) 7.3(x), Firepower Management Center (FMC/FMCv) 7.3(x) and Firepower eXtensible Operating System (FXOS) 2.13(x) | software | End of Support |
