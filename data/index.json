@@ -1025,6 +1025,9 @@
   "F4150-ASA-NGFW-BUN": [
     "cisco:hardware:firepower-4120-40-50-and-fpr-9300-sm24-36-44-series-security-appliances-modules-5-yr-subscriptions"
   ],
+  "FIM-7904E-USG": [
+    "fortinet:hardware:fim-7904e-usg"
+  ],
   "FIREPOWER 2100 SERIES SECURITY APPLIANCES & 5 YR SUBSCRIPTIONS": [
     "cisco:hardware:firepower-2100-series-security-appliances-5-yr-subscriptions"
   ],
@@ -2262,6 +2265,9 @@
   "FORTIGATE-6501F-USG": [
     "fortinet:hardware:fortigate-6501f-usg"
   ],
+  "FORTIGATE-7030E-QSFP28-USG": [
+    "fortinet:hardware:fortigate-7030e-qsfp28-usg"
+  ],
   "FORTIGATE-7040E-1": [
     "fortinet:hardware:fortigate-7040e-1"
   ],
@@ -2282,6 +2288,9 @@
   ],
   "FORTIGATE-7040E-6": [
     "fortinet:hardware:fortigate-7040e-6"
+  ],
+  "FORTIGATE-7040E-8-USG": [
+    "fortinet:hardware:fortigate-7040e-8-usg"
   ],
   "FORTIGATE-7060E-1": [
     "fortinet:hardware:fortigate-7060e-1"

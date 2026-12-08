@@ -1,4 +1,4 @@
-# Milestones in the next 365 days (from 2026-12-01)
+# Milestones in the next 365 days (from 2026-12-08)
 
 | Date | Vendor | Product | Type | Milestone |
 |---|---|---|---|---|
@@ -30,6 +30,9 @@
 | 2027-02-13 | Fortinet | FortiGate-400E-BYPASS-LENC | hardware | End of Sale |
 | 2027-02-13 | Fortinet | FortiGate-600E | hardware | End of Sale |
 | 2027-02-13 | Fortinet | FortiGate-601E | hardware | End of Sale |
+| 2027-03-02 | Fortinet | FIM-7904E-USG | hardware | End of Sale |
+| 2027-03-02 | Fortinet | FortiGate-7030E-QSFP28-USG | hardware | End of Sale |
+| 2027-03-02 | Fortinet | FortiGate-7040E-8-USG | hardware | End of Sale |
 | 2027-03-22 | Palo Alto Networks | PAN-PA-410 | hardware | End of Sale |
 | 2027-03-22 | Palo Alto Networks | PAN-PA-440 | hardware | End of Sale |
 | 2027-03-31 | Cisco | Firepower 9300 Series Security Appliances | hardware | End of Engineering |

@@ -1,11 +1,11 @@
 {
   "vendor": "Fortinet",
-  "fetched_at": "2026-11-23T22:50:36+00:00",
+  "fetched_at": "2026-12-08T00:40:36+00:00",
   "source_urls": [
     "https://support.fortinet.com/rss/Hardware.xml",
     "https://support.fortinet.com/rss/Software.xml"
   ],
-  "record_count": 560,
+  "record_count": 563,
   "records": [
     {
       "id": "fortinet:hardware:adm-fb8-g",
@@ -423,6 +423,34 @@
         "End of Support": "2029-12-30",
         "Last Supported Software Version": "N/A",
         "feed_pubDate": "2024-10-01",
+        "amended": false
+      },
+      "source_url": "https://support.fortinet.com/Information/ProductLifeCycle.aspx"
+    },
+    {
+      "id": "fortinet:hardware:fim-7904e-usg",
+      "vendor": "Fortinet",
+      "product_line": "FortiGateModule",
+      "type": "hardware",
+      "category": "firewall-accessory",
+      "name": "FIM-7904E-USG",
+      "models": [
+        "FIM-7904E-USG"
+      ],
+      "announced": "2026-12-01",
+      "end_of_sale": "2027-03-02",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2032-03-02",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "Category": "FortiGateModule",
+        "End of Order": "2027-03-02",
+        "Last Service Extension": "2031-03-02",
+        "End of Support": "2032-03-02",
+        "Last Supported Software Version": "N/A",
+        "feed_pubDate": "2026-12-01",
         "amended": false
       },
       "source_url": "https://support.fortinet.com/Information/ProductLifeCycle.aspx"
@@ -11124,6 +11152,34 @@
       "source_url": "https://support.fortinet.com/Information/ProductLifeCycle.aspx"
     },
     {
+      "id": "fortinet:hardware:fortigate-7030e-qsfp28-usg",
+      "vendor": "Fortinet",
+      "product_line": "FortiGate",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "FortiGate-7030E-QSFP28-USG",
+      "models": [
+        "FortiGate-7030E-QSFP28-USG"
+      ],
+      "announced": "2026-12-01",
+      "end_of_sale": "2027-03-02",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2032-03-02",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "Category": "FortiGate",
+        "End of Order": "2027-03-02",
+        "Last Service Extension": "2031-03-02",
+        "End of Support": "2032-03-02",
+        "Last Supported Software Version": "N/A",
+        "feed_pubDate": "2026-12-01",
+        "amended": false
+      },
+      "source_url": "https://support.fortinet.com/Information/ProductLifeCycle.aspx"
+    },
+    {
       "id": "fortinet:hardware:fortigate-7040e-1",
       "vendor": "Fortinet",
       "product_line": "FortiGate",
@@ -11315,6 +11371,34 @@
         "End of Support": "2024-12-31",
         "Last Supported Software Version": "N/A",
         "feed_pubDate": "2020-05-01",
+        "amended": false
+      },
+      "source_url": "https://support.fortinet.com/Information/ProductLifeCycle.aspx"
+    },
+    {
+      "id": "fortinet:hardware:fortigate-7040e-8-usg",
+      "vendor": "Fortinet",
+      "product_line": "FortiGate",
+      "type": "hardware",
+      "category": "firewall",
+      "name": "FortiGate-7040E-8-USG",
+      "models": [
+        "FortiGate-7040E-8-USG"
+      ],
+      "announced": "2026-12-01",
+      "end_of_sale": "2027-03-02",
+      "end_of_engineering": null,
+      "end_of_security_fixes": null,
+      "end_of_support": "2032-03-02",
+      "last_supported_os": null,
+      "replacement": null,
+      "vendor_fields": {
+        "Category": "FortiGate",
+        "End of Order": "2027-03-02",
+        "Last Service Extension": "2031-03-02",
+        "End of Support": "2032-03-02",
+        "Last Supported Software Version": "N/A",
+        "feed_pubDate": "2026-12-01",
         "amended": false
       },
       "source_url": "https://support.fortinet.com/Information/ProductLifeCycle.aspx"

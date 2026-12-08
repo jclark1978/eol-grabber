@@ -4,8 +4,8 @@
     <title>Fortinet Product Lifecycle (Hardware)</title>
     <link>https://support.fortinet.com/rss/</link>
     <description>Hardware Product Lifecycle information for Fortinet Products</description>
-    <lastBuildDate>Wed, 25 Nov 2026 11:08:00 -0800</lastBuildDate>
-    <a10:id>3257535a-4766-4569-a1f7-308ac3dd45e2</a10:id>
+    <lastBuildDate>Sun, 06 Dec 2026 23:10:16 -0800</lastBuildDate>
+    <a10:id>fd413764-1167-4266-8798-cb5e6d6cf856</a10:id>
     <item>
       <guid isPermaLink="false">1432c6497f57567aaf62cf7b2d26467c83bc4cfd8fd6a3a54f9d47d3522ba774</guid>
       <link>https://support.fortinet.com/rss/</link>
@@ -165,6 +165,22 @@
       <description>Category: Accessory, &lt;br/&gt;End of Order: 2024-04-25, &lt;br/&gt;Last Service Extension: 2028-04-25, &lt;br/&gt;End of Support: 2029-04-25, &lt;br/&gt;Last Supported Software Version: N/A</description>
       <pubDate>Fri, 26 Jan 2024 06:15:55 -0800</pubDate>
       <a10:updated>2024-01-26T06:15:55-08:00</a10:updated>
+    </item>
+    <item>
+      <guid isPermaLink="false">1cfbace1f59317976ac111fa7de967f98430e66e57c6f8a6d3fb9b3de4d0e0a1</guid>
+      <link>https://support.fortinet.com/rss/</link>
+      <title>FN-TRAN-SFP+BD27</title>
+      <description>Category: Accessory, &lt;br/&gt;End of Order: 2027-03-04, &lt;br/&gt;Last Service Extension: 2031-03-04, &lt;br/&gt;End of Support: 2032-03-04, &lt;br/&gt;Last Supported Software Version: N/A</description>
+      <pubDate>Thu, 03 Dec 2026 23:10:22 -0800</pubDate>
+      <a10:updated>2026-12-03T23:10:22-08:00</a10:updated>
+    </item>
+    <item>
+      <guid isPermaLink="false">1cfbace1f59317976ac111fa7de967f98430e66e57c6f8a6d3fb9b3de4d0e0a1</guid>
+      <link>https://support.fortinet.com/rss/</link>
+      <title>FN-TRAN-SFP+BD33</title>
+      <description>Category: Accessory, &lt;br/&gt;End of Order: 2027-03-04, &lt;br/&gt;Last Service Extension: 2031-03-04, &lt;br/&gt;End of Support: 2032-03-04, &lt;br/&gt;Last Supported Software Version: N/A</description>
+      <pubDate>Thu, 03 Dec 2026 23:10:22 -0800</pubDate>
+      <a10:updated>2026-12-03T23:10:22-08:00</a10:updated>
     </item>
     <item>
       <guid isPermaLink="false">0e041145125576a4c6a7b9e46f4a4ca019154b1fcf124ce32ba043cb85116d99</guid>
@@ -7103,6 +7119,14 @@
       <a10:updated>2025-10-15T00:10:46-07:00</a10:updated>
     </item>
     <item>
+      <guid isPermaLink="false">244103b96a04c0d7ca2e48fadf5475e830bfbe581e7ea07d5c824cb98600bacf</guid>
+      <link>https://support.fortinet.com/rss/</link>
+      <title>FortiGate-7030E-QSFP28-USG</title>
+      <description>Category: FortiGate, &lt;br/&gt;End of Order: 2027-03-02, &lt;br/&gt;Last Service Extension: 2031-03-02, &lt;br/&gt;End of Support: 2032-03-02, &lt;br/&gt;Last Supported Software Version: N/A</description>
+      <pubDate>Tue, 01 Dec 2026 23:10:24 -0800</pubDate>
+      <a10:updated>2026-12-01T23:10:24-08:00</a10:updated>
+    </item>
+    <item>
       <guid isPermaLink="false">ee487228b6c9238b554661d5a826235f0f4bbb94436f853ac21e10e7ef8a1134</guid>
       <link>https://support.fortinet.com/rss/</link>
       <title>FortiGate-7040E-1</title>
@@ -7157,6 +7181,14 @@
       <description>Category: FortiGate, &lt;br/&gt;End of Order: 2017-12-14, &lt;br/&gt;Last Service Extension: 2023-12-31, &lt;br/&gt;End of Support: 2024-12-31, &lt;br/&gt;Last Supported Software Version: N/A</description>
       <pubDate>Fri, 01 May 2020 10:36:46 -0700</pubDate>
       <a10:updated>2020-05-01T10:36:46-07:00</a10:updated>
+    </item>
+    <item>
+      <guid isPermaLink="false">244103b96a04c0d7ca2e48fadf5475e830bfbe581e7ea07d5c824cb98600bacf</guid>
+      <link>https://support.fortinet.com/rss/</link>
+      <title>FortiGate-7040E-8-USG</title>
+      <description>Category: FortiGate, &lt;br/&gt;End of Order: 2027-03-02, &lt;br/&gt;Last Service Extension: 2031-03-02, &lt;br/&gt;End of Support: 2032-03-02, &lt;br/&gt;Last Supported Software Version: N/A</description>
+      <pubDate>Tue, 01 Dec 2026 23:10:24 -0800</pubDate>
+      <a10:updated>2026-12-01T23:10:24-08:00</a10:updated>
     </item>
     <item>
       <guid isPermaLink="false">d11f17b6fef2733c917f6246679ef555a0e310ac08d6110db2414fd9d31bfb36</guid>
@@ -8293,6 +8325,14 @@
       <description>Category: FortiGateModule, &lt;br/&gt;End of Order: 2017-11-23, &lt;br/&gt;Last Service Extension: 2021-11-23, &lt;br/&gt;End of Support: 2022-11-23, &lt;br/&gt;Last Supported Software Version: N/A</description>
       <pubDate>Fri, 25 Aug 2017 06:15:15 -0700</pubDate>
       <a10:updated>2017-08-25T06:15:15-07:00</a10:updated>
+    </item>
+    <item>
+      <guid isPermaLink="false">244103b96a04c0d7ca2e48fadf5475e830bfbe581e7ea07d5c824cb98600bacf</guid>
+      <link>https://support.fortinet.com/rss/</link>
+      <title>FIM-7904E-USG</title>
+      <description>Category: FortiGateModule, &lt;br/&gt;End of Order: 2027-03-02, &lt;br/&gt;Last Service Extension: 2031-03-02, &lt;br/&gt;End of Support: 2032-03-02, &lt;br/&gt;Last Supported Software Version: N/A</description>
+      <pubDate>Tue, 01 Dec 2026 23:10:24 -0800</pubDate>
+      <a10:updated>2026-12-01T23:10:24-08:00</a10:updated>
     </item>
     <item>
       <guid isPermaLink="false">2aec56e28a530fa30948ef879e4593688e00df15bfffafc2a1fbd20fa9fec74a</guid>
@@ -9829,6 +9869,14 @@
       <description>Category: FortiSIEM, &lt;br/&gt;End of Order: 2024-05-30, &lt;br/&gt;Last Service Extension: 2028-05-30, &lt;br/&gt;End of Support: 2029-05-30, &lt;br/&gt;Last Supported Software Version: N/A</description>
       <pubDate>Fri, 01 Mar 2024 06:15:11 -0800</pubDate>
       <a10:updated>2024-03-01T06:15:11-08:00</a10:updated>
+    </item>
+    <item>
+      <guid isPermaLink="false">86819d4ae349cc071c887996a991115314e10997c9d4f4adf2b4d7c0e7495d3f</guid>
+      <link>https://support.fortinet.com/rss/</link>
+      <title>FortiSIEM-2200G</title>
+      <description>Category: FortiSIEM, &lt;br/&gt;End of Order: 2027-03-07, &lt;br/&gt;Last Service Extension: 2031-03-07, &lt;br/&gt;End of Support: 2032-03-07, &lt;br/&gt;Last Supported Software Version: N/A</description>
+      <pubDate>Sun, 06 Dec 2026 23:10:16 -0800</pubDate>
+      <a10:updated>2026-12-06T23:10:16-08:00</a10:updated>
     </item>
     <item>
       <guid isPermaLink="false">6e6c2047b93d0191e77dc8baaf4674f80e5a198e362b4d543e36716d7f38fa30</guid>
