@@ -422,9 +422,6 @@ fortinet:hardware:fortigate-60f-usg,Fortinet,FortiGate,hardware,firewall,FortiGa
 fortinet:hardware:fortigate-60m,Fortinet,FortiGate,hardware,firewall,FortiGate-60M,FortiGate-60M,,2007-04-17,,,2012-04-17,,,,https://support.fortinet.com/Information/ProductLifeCycle.aspx
 fortinet:hardware:fortigate-61e,Fortinet,FortiGate,hardware,firewall,FortiGate-61E,FortiGate-61E,2021-04-16,2021-07-15,,,2026-07-15,FortiOS 7.4,2027-05-11,,https://support.fortinet.com/Information/ProductLifeCycle.aspx
 fortinet:hardware:fortigate-61e-usg,Fortinet,FortiGate,hardware,firewall,FortiGate-61E-USG,FortiGate-61E-USG,2023-04-16,2023-07-15,,,2028-07-15,FortiOS 7.4,2027-05-11,,https://support.fortinet.com/Information/ProductLifeCycle.aspx
-fortinet:hardware:fortigate-61f,Fortinet,FortiGate,hardware,firewall,FortiGate-61F,FortiGate-61F,2026-10-15,2027-01-13,,,2032-01-13,,,,https://support.fortinet.com/Information/ProductLifeCycle.aspx
-fortinet:hardware:fortigate-61f-lenc,Fortinet,FortiGate,hardware,firewall,FortiGate-61F-LENC,FortiGate-61F-LENC,2026-10-15,2027-01-13,,,2032-01-13,,,,https://support.fortinet.com/Information/ProductLifeCycle.aspx
-fortinet:hardware:fortigate-61f-usg,Fortinet,FortiGate,hardware,firewall,FortiGate-61F-USG,FortiGate-61F-USG,2026-10-15,2027-01-13,,,2032-01-13,,,,https://support.fortinet.com/Information/ProductLifeCycle.aspx
 fortinet:hardware:fortigate-620b,Fortinet,FortiGate,hardware,firewall,FortiGate-620B,FortiGate-620B,,2016-08-02,,,2021-08-02,,,,https://support.fortinet.com/Information/ProductLifeCycle.aspx
 fortinet:hardware:fortigate-620b-dc,Fortinet,FortiGate,hardware,firewall,FortiGate-620B-DC,FortiGate-620B-DC,,2014-07-09,,,2019-07-09,,,,https://support.fortinet.com/Information/ProductLifeCycle.aspx
 fortinet:hardware:fortigate-620b-dc-g,Fortinet,FortiGate,hardware,firewall,FortiGate-620B-DC-G,FortiGate-620B-DC-G,,2014-07-09,,,2019-07-09,,,,https://support.fortinet.com/Information/ProductLifeCycle.aspx

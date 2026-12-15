@@ -4,8 +4,8 @@
     <title>Fortinet Product Lifecycle (Hardware)</title>
     <link>https://support.fortinet.com/rss/</link>
     <description>Hardware Product Lifecycle information for Fortinet Products</description>
-    <lastBuildDate>Sun, 06 Dec 2026 23:10:16 -0800</lastBuildDate>
-    <a10:id>fd413764-1167-4266-8798-cb5e6d6cf856</a10:id>
+    <lastBuildDate>Fri, 11 Dec 2026 17:42:44 -0800</lastBuildDate>
+    <a10:id>d9587084-6406-43eb-adb6-a1dd856c9ebe</a10:id>
     <item>
       <guid isPermaLink="false">1432c6497f57567aaf62cf7b2d26467c83bc4cfd8fd6a3a54f9d47d3522ba774</guid>
       <link>https://support.fortinet.com/rss/</link>
@@ -2103,12 +2103,12 @@
       <a10:updated>2018-07-16T06:15:05-07:00</a10:updated>
     </item>
     <item>
-      <guid isPermaLink="false">2668bc419e5c8f51f4961e0b488b2efae71fdeda45751800272cb1a45449821b</guid>
+      <guid isPermaLink="false">417573e8e876c43c9667038aaf6bd0d63ae99adc988daa90a19d848d6f07a370</guid>
       <link>https://support.fortinet.com/rss/</link>
       <title>FortiAP-221E</title>
       <description>Category: FortiAP, &lt;br/&gt;End of Order: 2025-12-30, &lt;br/&gt;Last Service Extension: 2029-12-30, &lt;br/&gt;End of Support: 2030-12-30, &lt;br/&gt;Last Supported Software Version: N/A</description>
-      <pubDate>Mon, 17 Nov 2025 17:37:48 -0800</pubDate>
-      <a10:updated>2025-11-17T17:37:48-08:00</a10:updated>
+      <pubDate>Fri, 11 Dec 2026 17:42:44 -0800</pubDate>
+      <a10:updated>2026-12-11T17:42:44-08:00</a10:updated>
     </item>
     <item>
       <guid isPermaLink="false">b491b82c9b932968619d27ba341294dc228a7717c182b298e4f352e8c2b19a6d</guid>
@@ -6911,30 +6911,6 @@
       <a10:updated>2023-04-16T06:15:22-07:00</a10:updated>
     </item>
     <item>
-      <guid isPermaLink="false">c4ae98987da53f6181fe1550bcc6ea553ee80089b6f9d7ba52d4753980741776</guid>
-      <link>https://support.fortinet.com/rss/</link>
-      <title>FortiGate-61F</title>
-      <description>Category: FortiGate, &lt;br/&gt;End of Order: 2027-01-13, &lt;br/&gt;Last Service Extension: 2031-01-13, &lt;br/&gt;End of Support: 2032-01-13, &lt;br/&gt;Last Supported Software Version: N/A</description>
-      <pubDate>Thu, 15 Oct 2026 00:10:26 -0700</pubDate>
-      <a10:updated>2026-10-15T00:10:26-07:00</a10:updated>
-    </item>
-    <item>
-      <guid isPermaLink="false">c4ae98987da53f6181fe1550bcc6ea553ee80089b6f9d7ba52d4753980741776</guid>
-      <link>https://support.fortinet.com/rss/</link>
-      <title>FortiGate-61F-LENC</title>
-      <description>Category: FortiGate, &lt;br/&gt;End of Order: 2027-01-13, &lt;br/&gt;Last Service Extension: 2031-01-13, &lt;br/&gt;End of Support: 2032-01-13, &lt;br/&gt;Last Supported Software Version: N/A</description>
-      <pubDate>Thu, 15 Oct 2026 00:10:26 -0700</pubDate>
-      <a10:updated>2026-10-15T00:10:26-07:00</a10:updated>
-    </item>
-    <item>
-      <guid isPermaLink="false">c4ae98987da53f6181fe1550bcc6ea553ee80089b6f9d7ba52d4753980741776</guid>
-      <link>https://support.fortinet.com/rss/</link>
-      <title>FortiGate-61F-USG</title>
-      <description>Category: FortiGate, &lt;br/&gt;End of Order: 2027-01-13, &lt;br/&gt;Last Service Extension: 2031-01-13, &lt;br/&gt;End of Support: 2032-01-13, &lt;br/&gt;Last Supported Software Version: N/A</description>
-      <pubDate>Thu, 15 Oct 2026 00:10:26 -0700</pubDate>
-      <a10:updated>2026-10-15T00:10:26-07:00</a10:updated>
-    </item>
-    <item>
       <guid isPermaLink="false">750360cc45a54ab0f863901467362415deabd1423e46c6dfd0d11508d96c8842</guid>
       <link>https://support.fortinet.com/rss/</link>
       <title>FortiGate-620B</title>
@@ -9893,6 +9869,14 @@
       <description>Category: FortiSIEM, &lt;br/&gt;End of Order: 2024-06-29, &lt;br/&gt;Last Service Extension: 2028-06-29, &lt;br/&gt;End of Support: 2029-06-29, &lt;br/&gt;Last Supported Software Version: N/A</description>
       <pubDate>Sun, 31 Mar 2024 06:16:02 -0700</pubDate>
       <a10:updated>2024-03-31T06:16:02-07:00</a10:updated>
+    </item>
+    <item>
+      <guid isPermaLink="false">a682335f84a212a3142ade68222eb474e94a1f5fc582cb6d264f19867d2726f7</guid>
+      <link>https://support.fortinet.com/rss/</link>
+      <title>FortiSIEM-3600G</title>
+      <description>Category: FortiSIEM, &lt;br/&gt;End of Order: 2027-03-08, &lt;br/&gt;Last Service Extension: 2031-03-08, &lt;br/&gt;End of Support: 2032-03-08, &lt;br/&gt;Last Supported Software Version: N/A</description>
+      <pubDate>Mon, 07 Dec 2026 23:10:15 -0800</pubDate>
+      <a10:updated>2026-12-07T23:10:15-08:00</a10:updated>
     </item>
     <item>
       <guid isPermaLink="false">78d6b73365e478f30cc40eb6638512211a9e4f1c0ae368a3849a630e69178d77</guid>

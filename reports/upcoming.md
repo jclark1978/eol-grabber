@@ -1,4 +1,4 @@
-# Milestones in the next 365 days (from 2026-12-08)
+# Milestones in the next 365 days (from 2026-12-15)
 
 | Date | Vendor | Product | Type | Milestone |
 |---|---|---|---|---|
@@ -16,9 +16,6 @@
 | 2027-01-13 | Fortinet | FortiGate-60F | hardware | End of Sale |
 | 2027-01-13 | Fortinet | FortiGate-60F-LENC | hardware | End of Sale |
 | 2027-01-13 | Fortinet | FortiGate-60F-USG | hardware | End of Sale |
-| 2027-01-13 | Fortinet | FortiGate-61F | hardware | End of Sale |
-| 2027-01-13 | Fortinet | FortiGate-61F-LENC | hardware | End of Sale |
-| 2027-01-13 | Fortinet | FortiGate-61F-USG | hardware | End of Sale |
 | 2027-01-31 | Cisco | Firepower 4110 Series Security Appliances & 5 YR Subscriptions | hardware | End of Support |
 | 2027-02-01 | Cisco Meraki | MX100-HW | hardware | End of Support |
 | 2027-02-13 | Fortinet | FortiGate-2200E | hardware | End of Sale |

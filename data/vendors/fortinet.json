@@ -1,11 +1,11 @@
 {
   "vendor": "Fortinet",
-  "fetched_at": "2026-12-08T00:40:36+00:00",
+  "fetched_at": "2026-12-15T08:51:25+00:00",
   "source_urls": [
     "https://support.fortinet.com/rss/Hardware.xml",
     "https://support.fortinet.com/rss/Software.xml"
   ],
-  "record_count": 563,
+  "record_count": 560,
   "records": [
     {
       "id": "fortinet:hardware:adm-fb8-g",
@@ -10419,90 +10419,6 @@
         "End of Support": "2028-07-15",
         "Last Supported Software Version": "7.4.0",
         "feed_pubDate": "2023-04-16",
-        "amended": false
-      },
-      "source_url": "https://support.fortinet.com/Information/ProductLifeCycle.aspx"
-    },
-    {
-      "id": "fortinet:hardware:fortigate-61f",
-      "vendor": "Fortinet",
-      "product_line": "FortiGate",
-      "type": "hardware",
-      "category": "firewall",
-      "name": "FortiGate-61F",
-      "models": [
-        "FortiGate-61F"
-      ],
-      "announced": "2026-10-15",
-      "end_of_sale": "2027-01-13",
-      "end_of_engineering": null,
-      "end_of_security_fixes": null,
-      "end_of_support": "2032-01-13",
-      "last_supported_os": null,
-      "replacement": null,
-      "vendor_fields": {
-        "Category": "FortiGate",
-        "End of Order": "2027-01-13",
-        "Last Service Extension": "2031-01-13",
-        "End of Support": "2032-01-13",
-        "Last Supported Software Version": "N/A",
-        "feed_pubDate": "2026-10-15",
-        "amended": false
-      },
-      "source_url": "https://support.fortinet.com/Information/ProductLifeCycle.aspx"
-    },
-    {
-      "id": "fortinet:hardware:fortigate-61f-lenc",
-      "vendor": "Fortinet",
-      "product_line": "FortiGate",
-      "type": "hardware",
-      "category": "firewall",
-      "name": "FortiGate-61F-LENC",
-      "models": [
-        "FortiGate-61F-LENC"
-      ],
-      "announced": "2026-10-15",
-      "end_of_sale": "2027-01-13",
-      "end_of_engineering": null,
-      "end_of_security_fixes": null,
-      "end_of_support": "2032-01-13",
-      "last_supported_os": null,
-      "replacement": null,
-      "vendor_fields": {
-        "Category": "FortiGate",
-        "End of Order": "2027-01-13",
-        "Last Service Extension": "2031-01-13",
-        "End of Support": "2032-01-13",
-        "Last Supported Software Version": "N/A",
-        "feed_pubDate": "2026-10-15",
-        "amended": false
-      },
-      "source_url": "https://support.fortinet.com/Information/ProductLifeCycle.aspx"
-    },
-    {
-      "id": "fortinet:hardware:fortigate-61f-usg",
-      "vendor": "Fortinet",
-      "product_line": "FortiGate",
-      "type": "hardware",
-      "category": "firewall",
-      "name": "FortiGate-61F-USG",
-      "models": [
-        "FortiGate-61F-USG"
-      ],
-      "announced": "2026-10-15",
-      "end_of_sale": "2027-01-13",
-      "end_of_engineering": null,
-      "end_of_security_fixes": null,
-      "end_of_support": "2032-01-13",
-      "last_supported_os": null,
-      "replacement": null,
-      "vendor_fields": {
-        "Category": "FortiGate",
-        "End of Order": "2027-01-13",
-        "Last Service Extension": "2031-01-13",
-        "End of Support": "2032-01-13",
-        "Last Supported Software Version": "N/A",
-        "feed_pubDate": "2026-10-15",
         "amended": false
       },
       "source_url": "https://support.fortinet.com/Information/ProductLifeCycle.aspx"

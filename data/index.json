@@ -2187,15 +2187,6 @@
   "FORTIGATE-61E-USG": [
     "fortinet:hardware:fortigate-61e-usg"
   ],
-  "FORTIGATE-61F": [
-    "fortinet:hardware:fortigate-61f"
-  ],
-  "FORTIGATE-61F-LENC": [
-    "fortinet:hardware:fortigate-61f-lenc"
-  ],
-  "FORTIGATE-61F-USG": [
-    "fortinet:hardware:fortigate-61f-usg"
-  ],
   "FORTIGATE-620B": [
     "fortinet:hardware:fortigate-620b"
   ],
